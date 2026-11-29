@@ -1,5 +1,45 @@
 [
   {
+    "UrlDomain": "xn---48-5cdp1cfpcb1amd.xn--p1ai",
+    "DeliveryUrl": [],
+    "PayloadUrl": [],
+    "IP": [
+      "185.114.247.197"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/pas-quarenmjn/94cd4813-aa79-42d8-bba9-8156bec6d70f/-/raw/main/9f436c01-4d48-451f-9ab8-dc60f530a0f1 | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/pas-quarenmjn/94cd4813-aa79-42d8-bba9-8156bec6d70f/-/raw/main/9f436c01-4d48-451f-9ab8-dc60f530a0f1"
+    ],
+    "ReportId": "cmx2bhnj10bt20omlm9q4s81u",
+    "ScannedAt": "2026-11-29T20:54:18.750000+00:00"
+  },
+  {
+    "UrlDomain": "wingschauffeurs.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [],
+    "IP": [
+      "104.21.49.13"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b"
+    ],
+    "ReportId": "cmx2bcr180bqp0omlo6b2w2oj",
+    "ScannedAt": "2026-11-29T20:50:30.064000+00:00"
+  },
+  {
     "UrlDomain": "auecomunica.com.br",
     "DeliveryUrl": [],
     "PayloadUrl": [],
