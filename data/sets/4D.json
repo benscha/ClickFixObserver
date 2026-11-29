@@ -1,5 +1,83 @@
 [
   {
+    "UrlDomain": "saltshakers.church",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "109.106.188.19"
+    ],
+    "Related": [
+      {
+        "Value": "https://codes-veri.beer/cc5be68dff06c367",
+        "Type": "payload download"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=8402fb1338daab6a166e91aa8c92a20798acfa98fb75c5a2&amp;_v=29933008",
+        "Type": "Reference"
+      }
+    ],
+    "Payload": "irm 'codes-veri.beer/cc5be68dff06c367'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/cc5be68dff06c367"
+    ],
+    "ReportId": "cmx28g4e107ze0oml4z0tkc7f",
+    "ScannedAt": "2026-11-29T19:29:08.486000+00:00"
+  },
+  {
+    "UrlDomain": "mercadofirm.com",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "172.67.137.5"
+    ],
+    "Related": [
+      {
+        "Value": "https://codes-veri.beer/316ff8fb219ed847",
+        "Type": "payload download"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=a3946e3ded820e3d2f02885bf63c8a3a176d58bb9403b402&amp;_v=29932992",
+        "Type": "Reference"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=8402fb1338daab6a166e91aa8c92a20798acfa98fb75c5a2&amp;_v=29932992",
+        "Type": "Reference"
+      }
+    ],
+    "Payload": "irm 'codes-veri.beer/316ff8fb219ed847'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/316ff8fb219ed847"
+    ],
+    "ReportId": "cmx27vljx074o0oml500vnxc0",
+    "ScannedAt": "2026-11-29T19:13:10.914000+00:00"
+  },
+  {
+    "UrlDomain": "www.mobile-werbelogistik.de",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "193.141.3.65"
+    ],
+    "Related": [
+      {
+        "Value": "https://codes-veri.beer/c8ef810659113e68",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "irm 'codes-veri.beer/c8ef810659113e68'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/c8ef810659113e68"
+    ],
+    "ReportId": "cmx27jz5x06kr0oml1a5tfjza",
+    "ScannedAt": "2026-11-29T19:04:08.712000+00:00"
+  },
+  {
     "UrlDomain": "airlex.es",
     "DeliveryUrl": [],
     "PayloadUrl": [],
@@ -4260,33 +4338,5 @@
     ],
     "ReportId": "cmwwj0nvv000e0omlrzpsql9i",
     "ScannedAt": "2026-11-25T19:38:25.950000+00:00"
-  },
-  {
-    "UrlDomain": "eduxmanager.com.br",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "20.115.232.15"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      },
-      {
-        "Value": "a",
-        "Type": "Hostname"
-      },
-      {
-        "Value": "b",
-        "Type": "Hostname"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/pas-quarenmjn/a1b22db-1028-4ff5-8353-9ef7c7fedbbd/-/raw/main/Ba-761bEc36334D | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/pas-quarenmjn/a1b22db-1028-4ff5-8353-9ef7c7fedbbd/-/raw/main/Ba-761bEc36334D"
-    ],
-    "ReportId": "cmwwhss5u0jtf0nmlt7brl6jz",
-    "ScannedAt": "2026-11-25T19:04:18.623000+00:00"
   }
 ]
