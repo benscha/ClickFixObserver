@@ -1,10 +1,10 @@
 [
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 72,
-    "ReportCount": 72,
+    "DistinctPayloadCount": 73,
+    "ReportCount": 73,
     "FirstSeen": "2026-11-24T12:50:28.989000+00:00",
-    "LastSeen": "2026-11-29T21:13:38.789000+00:00",
+    "LastSeen": "2026-11-29T21:33:07.917000+00:00",
     "ReportIds": [
       "cmwup06pq00gq0nmlesdeyr9i",
       "cmwuwyzjh05wa0nmlhr2fderx",
@@ -77,7 +77,8 @@
       "cmx28g4e107ze0oml4z0tkc7f",
       "cmx28mh8q088x0oml91wfxffb",
       "cmx297on408w10omlccpz372s",
-      "cmx2c6il30cq30omlq1oz0k0v"
+      "cmx2c6il30cq30omlq1oz0k0v",
+      "cmx2cvkph0dpw0omlktwrb1mr"
     ],
     "PayloadExamples": [
       "irm 'browse-login[.]info/083af9e16202853f'|iex;",
@@ -123,6 +124,7 @@
       "irm 'codes-veri.beer/bd59f763b48c1bfa'|iex;",
       "irm 'codes-veri.beer/bee93eae5f14eb1b'|iex;",
       "irm 'codes-veri.beer/c8ef810659113e68'|iex;",
+      "irm 'codes-veri.beer/c97917edda291495'|iex;",
       "irm 'codes-veri.beer/cbbfa66ec0158d5a'|iex;",
       "irm 'codes-veri.beer/cc5be68dff06c367'|iex;",
       "irm 'codes-veri.beer/d0d8e6a6a4100cd9'|iex;",
@@ -358,9 +360,9 @@
   {
     "Pattern": "IRM <URL> | IEX",
     "DistinctPayloadCount": 7,
-    "ReportCount": 45,
+    "ReportCount": 54,
     "FirstSeen": "2026-11-24T16:21:07.008000+00:00",
-    "LastSeen": "2026-11-29T21:30:35.719000+00:00",
+    "LastSeen": "2026-11-29T21:47:01.264000+00:00",
     "ReportIds": [
       "cmwuwj28t05ej0nmlr95x0d61",
       "cmwuwwrc505ra0nmluu7bv6rm",
@@ -406,7 +408,16 @@
       "cmx2bhnj10bt20omlm9q4s81u",
       "cmx2brsln0c6y0omlczcliajf",
       "cmx2cqk590ddn0omll1tflmqv",
-      "cmx2csbac0dfg0omljyc9t1t8"
+      "cmx2csbac0dfg0omljyc9t1t8",
+      "cmx2cv18l0do60oml4xqz0ph0",
+      "cmx2cw67s0dr10omltj4xkkmo",
+      "cmx2cw9d70ds40omlm57ku2to",
+      "cmx2cxh3f0dux0omlk1j1gce5",
+      "cmx2cyojv0dx50omlbjbfw7ix",
+      "cmx2cyq6g0dxh0omlimzn4w0v",
+      "cmx2czis00e0q0omlh9hwyc1y",
+      "cmx2dbn1s0eep0oml0pwtqg4x",
+      "cmx2ddfq00ei50omld6advqwh"
     ],
     "PayloadExamples": [
       "IRM gitlab[.]com/be1c-3b11c244d2b2/bc99-45b9-a035-f6af7c134dd7/-/raw/main/7F5-4410-9a93-F371ffdFaF84 | IEX",
