@@ -1,5 +1,53 @@
 [
   {
+    "UrlDomain": "www.rosymugno.com",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "89.46.105.67"
+    ],
+    "Related": [
+      {
+        "Value": "https://codes-veri.beer/ebef772dcd64b5e4",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "irm 'codes-veri.beer/ebef772dcd64b5e4'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/ebef772dcd64b5e4"
+    ],
+    "ReportId": "cmx14urcq06b00omlaqn735w1",
+    "ScannedAt": "2026-11-29T01:00:46.764000+00:00"
+  },
+  {
+    "UrlDomain": "delordcosmetics.com",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "91.108.98.237"
+    ],
+    "Related": [
+      {
+        "Value": "https://codes-veri.beer/f56be45e46ee6638",
+        "Type": "payload download"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=e10ef8de19605c32100e813253d3d24e5d4bc2d679abf1a5&amp;_v=29931896",
+        "Type": "Reference"
+      }
+    ],
+    "Payload": "irm 'codes-veri.beer/f56be45e46ee6638'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/f56be45e46ee6638"
+    ],
+    "ReportId": "cmx14qlbl06850omlz2oaz287",
+    "ScannedAt": "2026-11-29T00:57:32.305000+00:00"
+  },
+  {
     "UrlDomain": "perezjaime.com",
     "DeliveryUrl": [],
     "PayloadUrl": [],
@@ -5591,31 +5639,5 @@
     ],
     "ReportId": "cmwr7pgt22e9o0omlvwxnrtf0",
     "ScannedAt": "2026-11-22T02:22:56.866000+00:00"
-  },
-  {
-    "UrlDomain": "amadvancedmarketing.com",
-    "DeliveryUrl": [
-      "img-codes-cloude.info"
-    ],
-    "PayloadUrl": [],
-    "IP": [
-      "93.127.179.134"
-    ],
-    "Related": [
-      {
-        "Value": "https://img-codes-cloude.info/a54d10080461e81a",
-        "Type": "payload download"
-      },
-      {
-        "Value": "https://img-codes-cloude.info/api.php?s=8402fb1338daab6a166e91aa8c92a20798acfa98fb75c5a2&amp;_v=29921815",
-        "Type": "Reference"
-      }
-    ],
-    "Payload": "irm 'img-codes-cloude[.]info/a54d10080461e81a'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://img-codes-cloude.info/a54d10080461e81a"
-    ],
-    "ReportId": "cmwr4m1rl2b0o0omlqujsc9z5",
-    "ScannedAt": "2026-11-22T00:56:18.622000+00:00"
   }
 ]
