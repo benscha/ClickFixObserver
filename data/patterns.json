@@ -1,12 +1,11 @@
 [
   {
     "Pattern": "(irm '<URL>')|iex",
-    "DistinctPayloadCount": 66,
-    "ReportCount": 66,
-    "FirstSeen": "2026-11-22T11:36:15.111000+00:00",
+    "DistinctPayloadCount": 65,
+    "ReportCount": 65,
+    "FirstSeen": "2026-11-24T17:13:14.656000+00:00",
     "LastSeen": "2026-11-29T01:55:18.434000+00:00",
     "ReportIds": [
-      "cmwrrh0ok2s7r0oml44j633hs",
       "cmwuye3j107k00nmls10wj0uc",
       "cmwv1s4cm0azn0nmlkv8b9b53",
       "cmwv1x36l0b8l0nmlxoggkbf7",
@@ -125,7 +124,6 @@
       "(irm 'https://j7tracker[.]gb[.]net/gabo58lfmx/ca3229b1985ab5e5')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/gabo58lfmx/e47acd3c810cfbb1')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/ki9ao4wpdn/3d32e71b41be6ac2')|iex",
-      "(irm 'https://j7tracker[.]gb[.]net/prolivdante1/11e3b89ef6427fe6')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/sw1la1x22k/8100c381816daa56')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/sw1la1x22k/c06143360118595d')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/wp/1bc76e55aa259b71')|iex",
@@ -144,12 +142,11 @@
   },
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 62,
-    "ReportCount": 62,
-    "FirstSeen": "2026-11-22T11:49:50.296000+00:00",
+    "DistinctPayloadCount": 61,
+    "ReportCount": 61,
+    "FirstSeen": "2026-11-22T12:29:08.297000+00:00",
     "LastSeen": "2026-11-29T01:44:47.022000+00:00",
     "ReportIds": [
-      "cmwrryhp62sal0omlt5oe5t7e",
       "cmwrtd15i2swm0omle8yangfe",
       "cmwup06pq00gq0nmlesdeyr9i",
       "cmwuwyzjh05wa0nmlhr2fderx",
@@ -267,7 +264,6 @@
       "irm 'img-codes-cloude[.]info/783f029f67e20c9d'|iex;",
       "irm 'img-codes-cloude[.]info/830dbb6c74bd64f3'|iex;",
       "irm 'img-codes-cloude[.]info/8b7f0c443dc9c01c'|iex;",
-      "irm 'img-codes-cloude[.]info/8f7a30a49be53085'|iex;",
       "irm 'img-codes-cloude[.]info/90ee51f2617da38c'|iex;",
       "irm 'img-codes-cloude[.]info/a032e303c32e5dfc'|iex;",
       "irm 'img-codes-cloude[.]info/a3bde46f660137b8'|iex;",
