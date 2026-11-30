@@ -361,5 +361,84 @@
     ],
     "ReportId": "cmx2mls8p0p1f0omlj19kd60s",
     "ScannedAt": "2026-11-30T02:05:27.292000+00:00"
+  },
+  {
+    "UrlDomain": "www.planetcomunication.eu",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "89.46.106.62"
+    ],
+    "Related": [
+      {
+        "Value": "https://codes-veri.beer/2ef050ab49bc0369",
+        "Type": "payload download"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=8402fb1338daab6a166e91aa8c92a20798acfa98fb75c5a2&amp;_v=29933436",
+        "Type": "Reference"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=8402fb1338daab6a166e91aa8c92a20798acfa98fb75c5a2&amp;_v=29933434",
+        "Type": "Reference"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=8402fb1338daab6a166e91aa8c92a20798acfa98fb75c5a2&_v=29933436",
+        "Type": "Reference"
+      }
+    ],
+    "Payload": "irm 'codes-veri.beer/2ef050ab49bc0369'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/2ef050ab49bc0369"
+    ],
+    "ReportId": "cmx2ns2qe0qsb0omlb152tup1",
+    "ScannedAt": "2026-11-30T02:38:20.421000+00:00"
+  },
+  {
+    "UrlDomain": "chamanexperience.com",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [],
+    "IP": [
+      "134.0.11.238"
+    ],
+    "Related": [
+      {
+        "Value": "https://codes-veri.beer/678092fa0b4b0548",
+        "Type": "payload download"
+      },
+      {
+        "Value": "https://codes-veri.beer/api.php?s=8bd061fa7d7381768b017e1a56ca24f4d09c2bdbab3be2db&amp;_v=29933434",
+        "Type": "Reference"
+      }
+    ],
+    "Payload": "irm 'codes-veri.beer/678092fa0b4b0548'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/678092fa0b4b0548"
+    ],
+    "ReportId": "cmx2nntc90qjd0omlul68muin",
+    "ScannedAt": "2026-11-30T02:35:01.339000+00:00"
+  },
+  {
+    "UrlDomain": "www.claradiana.net",
+    "DeliveryUrl": [
+      "fauilinga.icu"
+    ],
+    "PayloadUrl": [
+      "https://fauilinga.icu/jJlKtL8fyCo4NWx-=645587be812b6e7f"
+    ],
+    "IP": [
+      "31.11.36.29"
+    ],
+    "Related": [],
+    "Payload": "irm 'https://fauilinga[.]icu/jJlKtL8fyCo4NWx-=645587be812b6e7f' | iex;",
+    "ResolvedDownloadUrl": [
+      "https://fauilinga.icu/jJlKtL8fyCo4NWx-=645587be812b6e7f"
+    ],
+    "ReportId": "cmx2nn5ab0qi10omlpy04i95a",
+    "ScannedAt": "2026-11-30T02:34:30.455000+00:00"
   }
 ]
