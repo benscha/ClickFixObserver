@@ -1,12 +1,11 @@
 [
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 90,
-    "ReportCount": 90,
-    "FirstSeen": "2026-11-24T17:03:39.058000+00:00",
+    "DistinctPayloadCount": 89,
+    "ReportCount": 89,
+    "FirstSeen": "2026-11-24T19:18:37.269000+00:00",
     "LastSeen": "2026-12-01T14:37:03.335000+00:00",
     "ReportIds": [
-      "cmwuy1res077h0nmly52hc6wy",
       "cmwv2vc0b0cn20nmlwq65u37w",
       "cmwv2yx180cw80nml5hla7v62",
       "cmwv3brgd0d650nmlz6sqlmmc",
@@ -186,18 +185,16 @@
       "irm 'img-codes-cloude[.]info/41d88dcc57a5f96c'|iex;",
       "irm 'img-codes-cloude[.]info/5de787e49bd3ae8c'|iex;",
       "irm 'img-codes-cloude[.]info/783f029f67e20c9d'|iex;",
-      "irm 'img-codes-cloude[.]info/830dbb6c74bd64f3'|iex;",
-      "irm 'img-codes-cloude[.]info/c5dee301a82e8e70'|iex;"
+      "irm 'img-codes-cloude[.]info/830dbb6c74bd64f3'|iex;"
     ]
   },
   {
     "Pattern": "(irm '<URL>')|iex",
-    "DistinctPayloadCount": 66,
-    "ReportCount": 66,
-    "FirstSeen": "2026-11-24T17:13:14.656000+00:00",
+    "DistinctPayloadCount": 65,
+    "ReportCount": 65,
+    "FirstSeen": "2026-11-24T18:48:07.730000+00:00",
     "LastSeen": "2026-11-29T17:38:57.424000+00:00",
     "ReportIds": [
-      "cmwuye3j107k00nmls10wj0uc",
       "cmwv1s4cm0azn0nmlkv8b9b53",
       "cmwv1x36l0b8l0nmlxoggkbf7",
       "cmwv2awoh0c040nmlb3t1x1r7",
@@ -309,7 +306,6 @@
       "(irm 'https://j7tracker[.]gb[.]net/Girya/8b1b5218aa56b2b4')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/Girya/a5e49da2eb6f1960')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/Girya/c0f2f5011d866ebe')|iex",
-      "(irm 'https://j7tracker[.]gb[.]net/click/8117764681afc8de')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/click/8d6a62fbc425bc67')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/gabo58lfmx/0dad23cef5c6b0cc')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/gabo58lfmx/46d88f5544dd39f6')|iex",
@@ -377,11 +373,10 @@
   {
     "Pattern": "IRM <URL> | IEX",
     "DistinctPayloadCount": 9,
-    "ReportCount": 63,
-    "FirstSeen": "2026-11-24T17:30:26.562000+00:00",
+    "ReportCount": 62,
+    "FirstSeen": "2026-11-24T18:24:09.780000+00:00",
     "LastSeen": "2026-12-01T16:57:30.819000+00:00",
     "ReportIds": [
-      "cmwuz07qy07ym0nml9jk9kcw7",
       "cmwv0xasy09ws0nmlu6n6b9bj",
       "cmwv13k540a270nmlwilsz750",
       "cmwv192j40a6w0nmlj896hnz4",
