@@ -1,10 +1,10 @@
 [
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 89,
-    "ReportCount": 89,
+    "DistinctPayloadCount": 90,
+    "ReportCount": 90,
     "FirstSeen": "2026-11-24T12:50:28.989000+00:00",
-    "LastSeen": "2026-11-30T22:30:56.975000+00:00",
+    "LastSeen": "2026-12-01T01:22:16.837000+00:00",
     "ReportIds": [
       "cmwup06pq00gq0nmlesdeyr9i",
       "cmwuwyzjh05wa0nmlhr2fderx",
@@ -94,7 +94,8 @@
       "cmx3te5kh09x80omlzlfr9nll",
       "cmx3tf7me09ye0omlkyo39u5j",
       "cmx3tg00f0a240omlrgkltzr0",
-      "cmx3uds3p0b4d0omlyjaotou6"
+      "cmx3uds3p0b4d0omlyjaotou6",
+      "cmx40i43w0c860omlg35c75eo"
     ],
     "PayloadExamples": [
       "irm 'browse-login[.]info/083af9e16202853f'|iex;",
@@ -161,6 +162,7 @@
       "irm 'codes-veri.beer/d1b5a1d0585dc188'|iex;",
       "irm 'codes-veri.beer/dd8880d2401f428f'|iex;",
       "irm 'codes-veri.beer/df149e6bab0d0467'|iex;",
+      "irm 'codes-veri.beer/e3b19336695598a2'|iex;",
       "irm 'codes-veri.beer/e908ef8a2e398ad4'|iex;",
       "irm 'codes-veri.beer/ebef772dcd64b5e4'|iex;",
       "irm 'codes-veri.beer/f072edaaf0267d85'|iex;",
