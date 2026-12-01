@@ -2836,43 +2836,5 @@
     ],
     "ReportId": "cmx137ojd05ir0omlmsboobya",
     "ScannedAt": "2026-11-29T00:14:50.363000+00:00"
-  },
-  {
-    "UrlDomain": "brandsnewsmw.com",
-    "DeliveryUrl": [
-      "cfverification.com"
-    ],
-    "PayloadUrl": [
-      "https://cfverification.com/8pchkbdes5/f75eca5493d7a200"
-    ],
-    "IP": [
-      "41.75.114.41"
-    ],
-    "Related": [],
-    "Payload": "(irm 'https://cfverification[.]com/8pchkbdes5/f75eca5493d7a200')|iex",
-    "ResolvedDownloadUrl": [
-      "https://cfverification.com/8pchkbdes5/f75eca5493d7a200"
-    ],
-    "ReportId": "cmx12eiq5054v0omlxc7womop",
-    "ScannedAt": "2026-11-28T23:52:09.852000+00:00"
-  },
-  {
-    "UrlDomain": "www.coonfiance.com.br",
-    "DeliveryUrl": [
-      "cfverification.com"
-    ],
-    "PayloadUrl": [
-      "https://cfverification.com/8pchkbdes5/4632f466f573fdba"
-    ],
-    "IP": [
-      "108.167.188.178"
-    ],
-    "Related": [],
-    "Payload": "(irm 'https://cfverification[.]com/8pchkbdes5/4632f466f573fdba')|iex",
-    "ResolvedDownloadUrl": [
-      "https://cfverification.com/8pchkbdes5/4632f466f573fdba"
-    ],
-    "ReportId": "cmx12cuky053b0omluxgkznzj",
-    "ScannedAt": "2026-11-28T23:50:51.922000+00:00"
   }
 ]
