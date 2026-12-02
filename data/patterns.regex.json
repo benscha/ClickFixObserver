@@ -108,5 +108,6 @@
   "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'oemcs5kp\\.ask-the-rehabber\\.com/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282",
   "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'z3zrfw9v\\.ask-the-rehabber\\.com/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282",
   "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'i5tpaofo\\.berzob\\.org/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282",
-  "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'kzlxnncu\\.berzob\\.org/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282"
+  "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'kzlxnncu\\.berzob\\.org/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282",
+  "(?s)cmd\\s+/c\\s+\"curl\\s+-sL\\s+(?:https?://)?[^\\s\"'<>|;`()]+\\s+>nul\";iex\\(irm\\s+(?:https?://)?[^\\s\"'<>|;`()]+\\);exit"
 ]
