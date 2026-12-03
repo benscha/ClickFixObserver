@@ -398,24 +398,5 @@
     ],
     "ReportId": "cmx6lfxa80bu70omlv6onnexa",
     "ScannedAt": "2026-12-02T20:43:58.953000+00:00"
-  },
-  {
-    "UrlDomain": "espaciobienesraicescuu.com",
-    "DeliveryUrl": [
-      "fauilinga.icu"
-    ],
-    "PayloadUrl": [
-      "https://fauilinga.icu/nMP04VDTKBsFu-7r=333c1f1e24381303"
-    ],
-    "IP": [
-      "159.198.67.139"
-    ],
-    "Related": [],
-    "Payload": "irm 'https://fauilinga[.]icu/nMP04VDTKBsFu-7r=333c1f1e24381303' | iex;",
-    "ResolvedDownloadUrl": [
-      "https://fauilinga.icu/nMP04VDTKBsFu-7r=333c1f1e24381303"
-    ],
-    "ReportId": "cmx6bdjf70bi80omldzeyy6yo",
-    "ScannedAt": "2026-12-02T16:02:11.534000+00:00"
   }
 ]

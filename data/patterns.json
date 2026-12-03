@@ -1,12 +1,11 @@
 [
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 76,
-    "ReportCount": 76,
-    "FirstSeen": "2026-11-26T16:00:18.255000+00:00",
+    "DistinctPayloadCount": 75,
+    "ReportCount": 75,
+    "FirstSeen": "2026-11-28T19:23:19.481000+00:00",
     "LastSeen": "2026-12-02T15:04:43.504000+00:00",
     "ReportIds": [
-      "cmwxqo0010fn10omlohd8wq8e",
       "cmx0sssfd00140omljarrrimh",
       "cmx0t770o00750oml58zddljn",
       "cmx0tirc800s10oml8r726yhl",
@@ -91,7 +90,6 @@
       "irm 'browse-gh-codes.beer/d5cb55f30c0592e6'|iex;",
       "irm 'browse-gh-codes.beer/ed6b5f0f3118d9a0'|iex;",
       "irm 'browse-gh-codes.beer/f65e7695e1be90ed'|iex;",
-      "irm 'browse-login[.]info/2b4f13a0ca6dcdfe'|iex;",
       "irm 'codes-veri.beer/00e6b98ae51df384'|iex;",
       "irm 'codes-veri.beer/0a560492b3d4b198'|iex;",
       "irm 'codes-veri.beer/2692d172ec75c73c'|iex;",
