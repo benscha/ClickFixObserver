@@ -1,5 +1,27 @@
 [
   {
+    "UrlDomain": "frauenchor-gladbach.de",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917"
+    ],
+    "IP": [
+      "188.68.47.175"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917 | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917"
+    ],
+    "ReportId": "cmx6rq8680dcd0omlpiphsg73",
+    "ScannedAt": "2026-12-02T23:39:57.335000+00:00"
+  },
+  {
     "UrlDomain": "f3martelinho.com",
     "DeliveryUrl": [],
     "PayloadUrl": [
@@ -17125,25 +17147,5 @@
     ],
     "ReportId": "cmwmti3a11uip0omlvh5hjhr9",
     "ScannedAt": "2026-11-19T00:34:13.487000+00:00"
-  },
-  {
-    "UrlDomain": "amanialnukhtha.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "107.180.116.64"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/dsy648ajd6ff/01a1e287-8de7-700c-802a-969604d519c9/-/raw/main/01a1e287-8de7-700c-802a-9696051416d5 | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/dsy648ajd6ff/01a1e287-8de7-700c-802a-969604d519c9/-/raw/main/01a1e287-8de7-700c-802a-9696051416d5"
-    ],
-    "ReportId": "cmwms5p8k1uev0omlqz8p9obh",
-    "ScannedAt": "2026-11-18T23:56:35.729000+00:00"
   }
 ]

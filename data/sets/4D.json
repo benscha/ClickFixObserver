@@ -1,5 +1,27 @@
 [
   {
+    "UrlDomain": "frauenchor-gladbach.de",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917"
+    ],
+    "IP": [
+      "188.68.47.175"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917 | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917"
+    ],
+    "ReportId": "cmx6rq8680dcd0omlpiphsg73",
+    "ScannedAt": "2026-12-02T23:39:57.335000+00:00"
+  },
+  {
     "UrlDomain": "f3martelinho.com",
     "DeliveryUrl": [],
     "PayloadUrl": [
@@ -8391,43 +8413,5 @@
     ],
     "ReportId": "cmx137ojd05ir0omlmsboobya",
     "ScannedAt": "2026-11-29T00:14:50.363000+00:00"
-  },
-  {
-    "UrlDomain": "brandsnewsmw.com",
-    "DeliveryUrl": [
-      "cfverification.com"
-    ],
-    "PayloadUrl": [
-      "https://cfverification.com/8pchkbdes5/f75eca5493d7a200"
-    ],
-    "IP": [
-      "41.75.114.41"
-    ],
-    "Related": [],
-    "Payload": "(irm 'https://cfverification[.]com/8pchkbdes5/f75eca5493d7a200')|iex",
-    "ResolvedDownloadUrl": [
-      "https://cfverification.com/8pchkbdes5/f75eca5493d7a200"
-    ],
-    "ReportId": "cmx12eiq5054v0omlxc7womop",
-    "ScannedAt": "2026-11-28T23:52:09.852000+00:00"
-  },
-  {
-    "UrlDomain": "www.coonfiance.com.br",
-    "DeliveryUrl": [
-      "cfverification.com"
-    ],
-    "PayloadUrl": [
-      "https://cfverification.com/8pchkbdes5/4632f466f573fdba"
-    ],
-    "IP": [
-      "108.167.188.178"
-    ],
-    "Related": [],
-    "Payload": "(irm 'https://cfverification[.]com/8pchkbdes5/4632f466f573fdba')|iex",
-    "ResolvedDownloadUrl": [
-      "https://cfverification.com/8pchkbdes5/4632f466f573fdba"
-    ],
-    "ReportId": "cmx12cuky053b0omluxgkznzj",
-    "ScannedAt": "2026-11-28T23:50:51.922000+00:00"
   }
 ]
