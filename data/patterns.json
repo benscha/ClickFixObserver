@@ -162,13 +162,11 @@
   },
   {
     "Pattern": "(irm '<URL>')|iex",
-    "DistinctPayloadCount": 34,
-    "ReportCount": 34,
-    "FirstSeen": "2026-11-27T02:39:15.342000+00:00",
+    "DistinctPayloadCount": 32,
+    "ReportCount": 32,
+    "FirstSeen": "2026-11-27T15:14:22.926000+00:00",
     "LastSeen": "2026-11-29T17:38:57.424000+00:00",
     "ReportIds": [
-      "cmwydhp3r0ha90oml1nct0d5i",
-      "cmwydtqb80hum0oml7etj4oca",
       "cmwz4gsnv0iq30omlwd650f6z",
       "cmwzd6ocn0ith0omltr54b6zu",
       "cmwzd702m0iv20omlo0974ppz",
@@ -234,9 +232,7 @@
       "(irm 'https://cfverification[.]com/ben/5090c6de66164869')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/8pchkbdes5/122c9ed39540c827')|iex",
       "(irm 'https://j7tracker[.]gb[.]net/8pchkbdes5/4af3ebdee69c4e0b')|iex",
-      "(irm 'https://j7tracker[.]gb[.]net/8pchkbdes5/6a000d322fd3c724')|iex",
-      "(irm 'https://j7tracker[.]gb[.]net/8pchkbdes5/d8c3e94f491383b9')|iex",
-      "(irm 'https://j7tracker[.]gb[.]net/sw1la1x22k/c06143360118595d')|iex"
+      "(irm 'https://j7tracker[.]gb[.]net/8pchkbdes5/6a000d322fd3c724')|iex"
     ]
   },
   {
@@ -317,14 +313,11 @@
   },
   {
     "Pattern": "IRM <URL> | IEX",
-    "DistinctPayloadCount": 8,
-    "ReportCount": 229,
-    "FirstSeen": "2026-11-27T02:43:03.507000+00:00",
+    "DistinctPayloadCount": 7,
+    "ReportCount": 226,
+    "FirstSeen": "2026-11-27T14:20:21.191000+00:00",
     "LastSeen": "2026-12-03T09:25:15.183000+00:00",
     "ReportIds": [
-      "cmwydml610hi40oml2u7u3v4n",
-      "cmwydmynx0hj60omlvef1h679",
-      "cmwydnli80hkh0oml9je3ct2q",
       "cmwz2jbcw0ief0omlg3kvw0zx",
       "cmx0tib7n00rc0omlp5klvgr1",
       "cmx13uv4u05x00oml78lwjpnx",
@@ -558,7 +551,6 @@
       "IRM gitlab[.]com/nova-84e1-18b2b/5500-e4c4-44c7-84d6-987c6ab00aba/-/raw/main/abb8-52e04871081f?ref_type=heads | IEX",
       "IRM gitlab[.]com/pas-quarenmjn/94cd4813-aa79-42d8-bba9-8156bec6d70f/-/raw/main/9f436c01-4d48-451f-9ab8-dc60f530a0f1 | IEX",
       "IRM gitlab[.]com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b | IEX",
-      "IRM gitlab[.]com/roza-1984y/6758f519-a0d7-4bf2-979d-776ccb798bd8/-/raw/main/44D483cA-0846-4A70-af30-62Bb86Fe4B12 | IEX",
       "IRM gitlab[.]com/roza-1984y/f040-4a05-a5c2-028278c5e7aa/-/raw/main/8a64-bd243eb92d97 | IEX",
       "IRM gitlab[.]com/roza-1984y/fc7c4c8d-7e66-47ea-87ed-b40e98a8863e/-/raw/main/843b6d0c-c4ef-4e12-bc10-06f57a2542a1 | IEX"
     ]
@@ -644,11 +636,10 @@
   {
     "Pattern": "(irm '<URL>' -UserAgent 'WUA/<WUA_ID>' -Headers @{'X-WUA'='<WUA_ID>'})|iex",
     "DistinctPayloadCount": 2,
-    "ReportCount": 4,
-    "FirstSeen": "2026-11-27T02:44:25.256000+00:00",
+    "ReportCount": 3,
+    "FirstSeen": "2026-11-28T22:00:01.635000+00:00",
     "LastSeen": "2026-12-02T02:55:57.262000+00:00",
     "ReportIds": [
-      "cmwydoc7q0hn80omlhpmp4wd9",
       "cmx0yeb7i03dc0omlo3oqffuo",
       "cmx2eozr80fsg0oml23nt8ndg",
       "cmx5jafiz08ud0oml03h0a0bg"
