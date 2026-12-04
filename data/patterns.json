@@ -311,12 +311,11 @@
   },
   {
     "Pattern": "IRM <URL> | IEX",
-    "DistinctPayloadCount": 7,
-    "ReportCount": 226,
-    "FirstSeen": "2026-11-27T14:20:21.191000+00:00",
+    "DistinctPayloadCount": 6,
+    "ReportCount": 225,
+    "FirstSeen": "2026-11-28T19:43:10.206000+00:00",
     "LastSeen": "2026-12-03T09:25:15.183000+00:00",
     "ReportIds": [
-      "cmwz2jbcw0ief0omlg3kvw0zx",
       "cmx0tib7n00rc0omlp5klvgr1",
       "cmx13uv4u05x00oml78lwjpnx",
       "cmx15suy107ba0omlmz9wna8e",
@@ -546,7 +545,6 @@
     "PayloadExamples": [
       "IRM gitlab[.]com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917 | IEX",
       "IRM gitlab[.]com/mintrocket36/dc35c65b-ed88-4ab5-ae42-4639f/-/raw/main/b57a69a8-ce45-44e6-868a-486148 | IEX",
-      "IRM gitlab[.]com/nova-84e1-18b2b/5500-e4c4-44c7-84d6-987c6ab00aba/-/raw/main/abb8-52e04871081f?ref_type=heads | IEX",
       "IRM gitlab[.]com/pas-quarenmjn/94cd4813-aa79-42d8-bba9-8156bec6d70f/-/raw/main/9f436c01-4d48-451f-9ab8-dc60f530a0f1 | IEX",
       "IRM gitlab[.]com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b | IEX",
       "IRM gitlab[.]com/roza-1984y/f040-4a05-a5c2-028278c5e7aa/-/raw/main/8a64-bd243eb92d97 | IEX",
