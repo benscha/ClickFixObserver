@@ -10664,27 +10664,5 @@
     ],
     "ReportId": "cmwx13u170dae0omlmlgsvgxf",
     "ScannedAt": "2026-11-26T04:04:47.006000+00:00"
-  },
-  {
-    "UrlDomain": "riskiriswandi.com",
-    "DeliveryUrl": [
-      "browse-login.info"
-    ],
-    "PayloadUrl": [],
-    "IP": [
-      "91.108.98.133"
-    ],
-    "Related": [
-      {
-        "Value": "https://browse-login.info/66a3105c05a5b069",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "irm 'browse-login[.]info/66a3105c05a5b069'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://browse-login.info/66a3105c05a5b069"
-    ],
-    "ReportId": "cmwx071yw0c8v0omlp9z99b26",
-    "ScannedAt": "2026-11-26T03:39:17.631000+00:00"
   }
 ]
