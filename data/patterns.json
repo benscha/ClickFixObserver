@@ -1,12 +1,11 @@
 [
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 71,
-    "ReportCount": 71,
-    "FirstSeen": "2026-11-28T20:50:58.917000+00:00",
+    "DistinctPayloadCount": 70,
+    "ReportCount": 70,
+    "FirstSeen": "2026-11-28T21:20:51.477000+00:00",
     "LastSeen": "2026-12-02T15:04:43.504000+00:00",
     "ReportIds": [
-      "cmx0vxin502ke0omlb7qt4b43",
       "cmx0wzxt202wq0omlwscpelms",
       "cmx0xpoqb033i0oml8sjwv5va",
       "cmx0ydaps03bx0oml29b1ke1c",
@@ -112,7 +111,6 @@
       "irm 'codes-veri.beer/82b974e31e5f312f'|iex;",
       "irm 'codes-veri.beer/84b20b969552e5ec'|iex;",
       "irm 'codes-veri.beer/86f660a3b7d0fcb9'|iex;",
-      "irm 'codes-veri.beer/8a9b3e727c9a4d36'|iex;",
       "irm 'codes-veri.beer/906e6be9cab1f0c0'|iex;",
       "irm 'codes-veri.beer/9121999456729ee7'|iex;",
       "irm 'codes-veri.beer/94bc8b5c60e1af81'|iex;",
@@ -154,12 +152,11 @@
   },
   {
     "Pattern": "(irm '<URL>')|iex",
-    "DistinctPayloadCount": 27,
-    "ReportCount": 27,
-    "FirstSeen": "2026-11-28T20:37:50.065000+00:00",
+    "DistinctPayloadCount": 26,
+    "ReportCount": 26,
+    "FirstSeen": "2026-11-28T21:14:23.838000+00:00",
     "LastSeen": "2026-11-29T17:38:57.424000+00:00",
     "ReportIds": [
-      "cmx0vgm2l02d70oml0ryzf356",
       "cmx0wrmpn02tq0omlkbl6ydul",
       "cmx0yp98d03l60omlxtqndmop",
       "cmx0zv60r03ua0omlou6q7qfh",
@@ -207,7 +204,6 @@
       "(irm 'https://cfverification[.]com/8pchkbdes5/a0fdecfa42aa3775')|iex",
       "(irm 'https://cfverification[.]com/8pchkbdes5/a9e0b4d731d02e3f')|iex",
       "(irm 'https://cfverification[.]com/8pchkbdes5/acd66c0ba8813f0c')|iex",
-      "(irm 'https://cfverification[.]com/8pchkbdes5/b2894c9543046b52')|iex",
       "(irm 'https://cfverification[.]com/8pchkbdes5/b84bf0ded7b74961')|iex",
       "(irm 'https://cfverification[.]com/8pchkbdes5/c947372db44edb96')|iex",
       "(irm 'https://cfverification[.]com/8pchkbdes5/d1b4f0eade2f727b')|iex",
