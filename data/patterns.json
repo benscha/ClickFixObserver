@@ -1,10 +1,10 @@
 [
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 22,
-    "ReportCount": 22,
+    "DistinctPayloadCount": 23,
+    "ReportCount": 23,
     "FirstSeen": "2026-12-02T05:24:40.356000+00:00",
-    "LastSeen": "2026-12-08T15:29:07.346000+00:00",
+    "LastSeen": "2026-12-08T16:13:10.887000+00:00",
     "ReportIds": [
       "cmx5olom209ym0oml58cxaomx",
       "cmx5vuu4s0a6b0omlxnwfx5v0",
@@ -27,7 +27,8 @@
       "cmxen50zp062w0oml5yxt1uae",
       "cmxeupro906f30omljosgkd4q",
       "cmxeuqzvj06gt0omllnamkvlh",
-      "cmxeuu4en06ih0omlaaamp4he"
+      "cmxeuu4en06ih0omlaaamp4he",
+      "cmxewes7c06nd0omll7reavod"
     ],
     "PayloadExamples": [
       "irm 'browse-gh-codes.beer/0d6ec48693e31c4b'|iex;",
@@ -50,6 +51,7 @@
       "irm 'cloflare-codes.beer/66d317bee399dadd'|iex;",
       "irm 'cloflare-codes.beer/703c1d858e4332b1'|iex;",
       "irm 'cloflare-codes.beer/7c4d0d65250f582b'|iex;",
+      "irm 'cloflare-codes.beer/9f3b2eecd5069013'|iex;",
       "irm 'cloflare-codes.beer/bf853bff1f998675'|iex;",
       "irm 'cloflare-codes.beer/c7849b8bc99aae6a'|iex;"
     ]
