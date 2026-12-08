@@ -851,5 +851,24 @@
     ],
     "ReportId": "cmxe22qa003z80omlie2y8oxg",
     "ScannedAt": "2026-12-08T02:04:00.090000+00:00"
+  },
+  {
+    "UrlDomain": "cms-lmcv13.zaptest.nl",
+    "DeliveryUrl": [
+      "cloudflare-verlfy.com"
+    ],
+    "PayloadUrl": [
+      "https://cloudflare-verlfy.com/ki9ao4wpdn/c481ae6ac700245e"
+    ],
+    "IP": [
+      "84.22.106.85"
+    ],
+    "Related": [],
+    "Payload": "(irm 'https://cloudflare-verlfy[.]com/ki9ao4wpdn/c481ae6ac700245e')|iex",
+    "ResolvedDownloadUrl": [
+      "https://cloudflare-verlfy.com/ki9ao4wpdn/c481ae6ac700245e"
+    ],
+    "ReportId": "cmxe40saz049i0omlqi1tk1fl",
+    "ScannedAt": "2026-12-08T02:58:28.635000+00:00"
   }
 ]
