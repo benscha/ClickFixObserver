@@ -1,5 +1,71 @@
 [
   {
+    "UrlDomain": "www.diversylockers.com.mx",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "192.185.168.246"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxf6dv7e00zj0oml4t1fa4v6",
+    "ScannedAt": "2026-12-08T20:52:24.317000+00:00"
+  },
+  {
+    "UrlDomain": "gaboardidasorte.com.br",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "187.45.191.82"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxf6ds2f00ve0omlfy27ii5s",
+    "ScannedAt": "2026-12-08T20:52:20.188000+00:00"
+  },
+  {
+    "UrlDomain": "radiologiasantaimelda.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "162.241.203.101"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxf6cmro00u90oml15w2l5wl",
+    "ScannedAt": "2026-12-08T20:51:26.714000+00:00"
+  },
+  {
     "UrlDomain": "www.rolas.de",
     "DeliveryUrl": [
       "cloflare-codes.beer"
@@ -10058,45 +10124,5 @@
     ],
     "ReportId": "cmx2brsln0c6y0omlczcliajf",
     "ScannedAt": "2026-11-29T21:02:11.904000+00:00"
-  },
-  {
-    "UrlDomain": "xn---48-5cdp1cfpcb1amd.xn--p1ai",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "185.114.247.197"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/pas-quarenmjn/94cd4813-aa79-42d8-bba9-8156bec6d70f/-/raw/main/9f436c01-4d48-451f-9ab8-dc60f530a0f1 | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/pas-quarenmjn/94cd4813-aa79-42d8-bba9-8156bec6d70f/-/raw/main/9f436c01-4d48-451f-9ab8-dc60f530a0f1"
-    ],
-    "ReportId": "cmx2bhnj10bt20omlm9q4s81u",
-    "ScannedAt": "2026-11-29T20:54:18.750000+00:00"
-  },
-  {
-    "UrlDomain": "wingschauffeurs.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "104.21.49.13"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/roza-1984y/04310b7e-3435-4f37-abee-d021c7cbd18d/-/raw/main/9f6af8a1-7b69-4f3f-866c-00d554ec047b"
-    ],
-    "ReportId": "cmx2bcr180bqp0omlo6b2w2oj",
-    "ScannedAt": "2026-11-29T20:50:30.064000+00:00"
   }
 ]
