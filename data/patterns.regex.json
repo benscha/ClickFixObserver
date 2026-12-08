@@ -112,5 +112,6 @@
   "(?s)cmd\\s+/c\\s+\"curl\\s+-sL\\s+(?:https?://)?[^\\s\"'<>|;`()]+\\s+>nul\";iex\\(irm\\s+(?:https?://)?[^\\s\"'<>|;`()]+\\);exit",
   "(?s)powershell\\s+-ExecutionPolicy\\s+Bypass\\s+-w\\s+hidden\\s+-c\\s+\\\\\"IEX\\s+\\(New-Object\\s+Net\\.WebClient\\)\\.DownloadString\\('(?:https?://)?[^\\s\"'<>|;`()]+'\\)\\\\\"\",",
   "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'nggyt5kp\\.bulanimlek\\.fun/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282",
-  "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'hy09jzch\\.bulanimlek\\.fun/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282"
+  "(?s)/bin/bash\\s+-c\\s+\"\\$\\(curl\\s+-A\\s+'Mac\\s+OS\\s+X\\s+10_15_7'\\s+-fsSL\\s+'hy09jzch\\.bulanimlek\\.fun/\\?ublib='\\)\";\\s+echo\\s+\"\"BotGuard:\\s+Answer\\s+the\\s+protector\\s+challenge\\.\\s+Ref:\\s+73282",
+  "(?s)powershell\\s+-nop\\s+-c\\s+\"\\$fl=\\$env:TEMP\\+'\\\\mn\\.ps1';\\s+powershell\\s+curl\\.exe\\s+-sk\\s+-o\\s+\\$fl\\s+'(?:https?://)?[^\\s\"'<>|;`()]+';powershell\\s+-ep\\s+bypass\\s+-File\\s+\\$fl\""
 ]
