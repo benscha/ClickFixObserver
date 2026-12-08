@@ -1,5 +1,53 @@
 [
   {
+    "UrlDomain": "references.i-care-sst.ch",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/be1c-3b11c244d2b2/c51-4347-a849-277d05af17c/-/raw/main/42d3-a28c-7c2cd855807e"
+    ],
+    "IP": [
+      "185.125.27.88"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      },
+      {
+        "Value": "n",
+        "Type": "Hostname"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/be1c-3b11c244d2b2/c51-4347-a849-277d05af17c/-/raw/main/42d3-a28c-7c2cd855807e | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/be1c-3b11c244d2b2/c51-4347-a849-277d05af17c/-/raw/main/42d3-a28c-7c2cd855807e"
+    ],
+    "ReportId": "cmxe746it04g90omlsqynl8fw",
+    "ScannedAt": "2026-12-08T04:25:05.845000+00:00"
+  },
+  {
+    "UrlDomain": "theweightlossadvocates.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "151.101.2.159"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxe6ndtv04ev0omlrutd1cmv",
+    "ScannedAt": "2026-12-08T04:12:02.111000+00:00"
+  },
+  {
     "UrlDomain": "cms-lmcv13.zaptest.nl",
     "DeliveryUrl": [
       "cloudflare-verlfy.com"
