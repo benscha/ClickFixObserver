@@ -1,14 +1,11 @@
 [
   {
     "Pattern": "irm '<URL>'|iex;",
-    "DistinctPayloadCount": 25,
-    "ReportCount": 25,
-    "FirstSeen": "2026-12-02T14:59:54.342000+00:00",
+    "DistinctPayloadCount": 22,
+    "ReportCount": 22,
+    "FirstSeen": "2026-12-02T15:04:43.504000+00:00",
     "LastSeen": "2026-12-09T12:14:30.579000+00:00",
     "ReportIds": [
-      "cmx695fsj0ats0oml527ogzff",
-      "cmx696byt0awm0omlf5vmiwhz",
-      "cmx696cys0awx0omlmpsn6em7",
       "cmx69bmwg0b1n0omlgc5bu5ue",
       "cmxdvp2sz023i0oml1yuppxyx",
       "cmxdxofmm02oy0oml2q3wlwd4",
@@ -34,12 +31,9 @@
     ],
     "PayloadExamples": [
       "irm 'browse-gh-codes.beer/0d6ec48693e31c4b'|iex;",
-      "irm 'browse-gh-codes.beer/4f8fe70655057b65'|iex;",
       "irm 'browse-gh-codes.beer/95f72cd197ce9acd'|iex;",
       "irm 'browse-gh-codes.beer/b3e9a76cf8511432'|iex;",
-      "irm 'browse-gh-codes.beer/b8a71de1879f252b'|iex;",
       "irm 'browse-gh-codes.beer/d09ec5f7a0c07923'|iex;",
-      "irm 'browse-gh-codes.beer/d5cb55f30c0592e6'|iex;",
       "irm 'browse-gh-codes.beer/d7f2bee03e158876'|iex;",
       "irm 'browse-gh-codes.beer/e0c1a73f8dde3c08'|iex;",
       "irm 'browse-gh-codes.beer/f1be91a6fe5d90c2'|iex;",
@@ -214,12 +208,10 @@
   {
     "Pattern": "IRM <URL> | IEX",
     "DistinctPayloadCount": 3,
-    "ReportCount": 26,
-    "FirstSeen": "2026-12-02T15:00:02.522000+00:00",
+    "ReportCount": 24,
+    "FirstSeen": "2026-12-02T20:43:58.953000+00:00",
     "LastSeen": "2026-12-08T20:52:24.317000+00:00",
     "ReportIds": [
-      "cmx695m350aua0oml6iia04hf",
-      "cmx695qgo0av40oml46600ztk",
       "cmx6lfxa80bu70omlv6onnexa",
       "cmx6lzfiq0bw30omlvwbcbdh6",
       "cmx6pyowg0dbk0oml4j79luaz",
