@@ -3228,27 +3228,5 @@
     ],
     "ReportId": "cmx6ue3na0dfo0omlxg47ig2w",
     "ScannedAt": "2026-12-03T00:54:30.447000+00:00"
-  },
-  {
-    "UrlDomain": "frauenchor-gladbach.de",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://gitlab.com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917"
-    ],
-    "IP": [
-      "188.68.47.175"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917 | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/mintrocket36/458c-890c-4e8d57d2de22/-/raw/main/9119-4c70-a883-a628272a8917"
-    ],
-    "ReportId": "cmx6rq8680dcd0omlpiphsg73",
-    "ScannedAt": "2026-12-02T23:39:57.335000+00:00"
   }
 ]
