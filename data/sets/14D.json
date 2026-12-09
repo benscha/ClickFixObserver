@@ -1,5 +1,69 @@
 [
   {
+    "UrlDomain": "www.praktijkreconnect.nl",
+    "DeliveryUrl": [
+      "umttlsche01.cc"
+    ],
+    "PayloadUrl": [
+      "https://umttlsche01.cc/cdn/sync/traffic?r=67f5"
+    ],
+    "IP": [
+      "83.137.150.159"
+    ],
+    "Related": [
+      {
+        "Value": "https://umttlsche01.cc/cdn/sync/traffic?r=67f5|iex",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "irm https://umttlsche01[.]cc/cdn/sync/traffic?r=67f5|iex",
+    "ResolvedDownloadUrl": [
+      "https://umttlsche01.cc/cdn/sync/traffic?r=67f5|iex"
+    ],
+    "ReportId": "cmxgb8i0t00100omlevtbz3wq",
+    "ScannedAt": "2026-12-09T15:55:58.213000+00:00"
+  },
+  {
+    "UrlDomain": "levenmetennakanker.nl",
+    "DeliveryUrl": [
+      "umttlsche01.cc"
+    ],
+    "PayloadUrl": [
+      "https://umttlsche01.cc/cdn/sync/traffic?r=bb6b"
+    ],
+    "IP": [
+      "136.144.137.250"
+    ],
+    "Related": [
+      {
+        "Value": "https://umttlsche01.cc/click_manual?h=levenmetennakanker.nl&amp;r=e91dfdc1748f77ff&amp;_=1796831736048",
+        "Type": "Reference"
+      },
+      {
+        "Value": "https://umttlsche01.cc/cdn/sync/traffic?r=bb6b|iex",
+        "Type": "payload download"
+      },
+      {
+        "Value": "https://umttlsche01.cc/assets/vendor.min.js",
+        "Type": "Reference"
+      },
+      {
+        "Value": "https://umttlsche01.cc/click_visit?h=levenmetennakanker.nl&amp;r=e91dfdc1748f77ff&amp;_=1796831715039",
+        "Type": "Reference"
+      },
+      {
+        "Value": "https://umttlsche01.cc/click_grid?h=levenmetennakanker.nl&amp;r=e91dfdc1748f77ff&amp;_=1796831732980",
+        "Type": "Reference"
+      }
+    ],
+    "Payload": "irm https://umttlsche01[.]cc/cdn/sync/traffic?r=bb6b|iex",
+    "ResolvedDownloadUrl": [
+      "https://umttlsche01.cc/cdn/sync/traffic?r=bb6b|iex"
+    ],
+    "ReportId": "cmxgb8343000b0omlmo1gouy1",
+    "ScannedAt": "2026-12-09T15:55:38.878000+00:00"
+  },
+  {
     "UrlDomain": "tynordesigner.free.nf",
     "DeliveryUrl": [
       "cloflare-codes.beer"
@@ -15465,24 +15529,5 @@
     ],
     "ReportId": "cmwwbv3ha0j820nml8gy9rxse",
     "ScannedAt": "2026-11-25T16:18:08.931000+00:00"
-  },
-  {
-    "UrlDomain": "chembeam.com",
-    "DeliveryUrl": [
-      "j7tracker.gb.net"
-    ],
-    "PayloadUrl": [
-      "https://j7tracker.gb.net/gabo58lfmx/ca3229b1985ab5e5"
-    ],
-    "IP": [
-      "136.243.82.43"
-    ],
-    "Related": [],
-    "Payload": "(irm 'https://j7tracker[.]gb[.]net/gabo58lfmx/ca3229b1985ab5e5')|iex",
-    "ResolvedDownloadUrl": [
-      "https://j7tracker.gb.net/gabo58lfmx/ca3229b1985ab5e5"
-    ],
-    "ReportId": "cmwwazzqj0i870nmlxasb8r3g",
-    "ScannedAt": "2026-11-25T15:53:57.691000+00:00"
   }
 ]
