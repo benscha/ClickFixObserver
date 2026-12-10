@@ -7267,5 +7267,27 @@
     ],
     "ReportId": "cmxgpdhe60a450oml09dzashp",
     "ScannedAt": "2026-12-09T22:31:45.296000+00:00"
+  },
+  {
+    "UrlDomain": "larissapharma.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "210.2.86.93"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxgsbctk00qr0omlyn744j0t",
+    "ScannedAt": "2026-12-09T23:54:04.899000+00:00"
   }
 ]
