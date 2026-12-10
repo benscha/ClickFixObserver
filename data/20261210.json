@@ -582,5 +582,27 @@
     ],
     "ReportId": "cmxht0wiy01te0omlnqfk3e0c",
     "ScannedAt": "2026-12-10T17:01:43.022000+00:00"
+  },
+  {
+    "UrlDomain": "chicagolandbullrentals.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "192.185.41.194"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxhwwzjd01xp0oml2s9mpyro",
+    "ScannedAt": "2026-12-10T18:50:38.776000+00:00"
   }
 ]
