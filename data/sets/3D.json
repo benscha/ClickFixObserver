@@ -1,5 +1,27 @@
 [
   {
+    "UrlDomain": "jamibo.nl",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "193.141.3.67"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxgt2fkh00wd0omlel44qw6s",
+    "ScannedAt": "2026-12-10T00:15:08.189000+00:00"
+  },
+  {
     "UrlDomain": "larissapharma.com",
     "DeliveryUrl": [],
     "PayloadUrl": [

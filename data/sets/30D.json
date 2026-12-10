@@ -1,5 +1,27 @@
 [
   {
+    "UrlDomain": "jamibo.nl",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "IP": [
+      "193.141.3.67"
+    ],
+    "Related": [
+      {
+        "Value": "gitlab.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
+    "ResolvedDownloadUrl": [
+      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
+    ],
+    "ReportId": "cmxgt2fkh00wd0omlel44qw6s",
+    "ScannedAt": "2026-12-10T00:15:08.189000+00:00"
+  },
+  {
     "UrlDomain": "larissapharma.com",
     "DeliveryUrl": [],
     "PayloadUrl": [
@@ -45269,22 +45291,5 @@
     ],
     "ReportId": "cmw9zizln07hd0oml2za1wlqb",
     "ScannedAt": "2026-11-10T01:01:52.755000+00:00"
-  },
-  {
-    "UrlDomain": "2taxi.ir",
-    "DeliveryUrl": [
-      "fastly.jsdelivr.net"
-    ],
-    "PayloadUrl": [],
-    "IP": [
-      "213.108.240.86"
-    ],
-    "Related": [],
-    "Payload": "IRM fastly[.]jsdelivr[.]net/g\"h\"/wiktor1992kl/sds37465-df459-kcne8xhf-ajdf55/ea25409061fa | IEX",
-    "ResolvedDownloadUrl": [
-      "https://fastly.jsdelivr.net/gh/wiktor1992kl/sds37465-df459-kcne8xhf-ajdf55/ea25409061fa"
-    ],
-    "ReportId": "cmw9xznov07gc0omlfempg6ha",
-    "ScannedAt": "2026-11-10T00:18:51.233000+00:00"
   }
 ]
