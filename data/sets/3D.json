@@ -8673,27 +8673,5 @@
     ],
     "ReportId": "cmxets4tj06cm0oml21ruuleo",
     "ScannedAt": "2026-12-08T14:59:34.958000+00:00"
-  },
-  {
-    "UrlDomain": "amusemattebooksanta.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
-    ],
-    "IP": [
-      "46.202.177.186"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
-    ],
-    "ReportId": "cmxeqrlac069o0omls1r8x78e",
-    "ScannedAt": "2026-12-08T13:35:10.779000+00:00"
   }
 ]
