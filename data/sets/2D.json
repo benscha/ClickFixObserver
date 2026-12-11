@@ -7586,27 +7586,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxgdacnd025r0omluajq720n",
     "ScannedAt": "2026-12-09T16:53:23.801000+00:00"
-  },
-  {
-    "UrlDomain": "onlinendts.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
-    ],
-    "IP": [
-      "23.88.19.39"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/roza-1984y/74d-4be4-b0d5-a0fc13b1d9cb/-/raw/main/211-f57e0ad1e36b"
-    ],
-    "ReportId": "cmxgbkrnc008c0omlcl6xyusd",
-    "ScannedAt": "2026-12-09T16:05:30.569000+00:00"
   }
 ]
