@@ -16479,27 +16479,5 @@
     ],
     "ReportId": "cmx528h9p01sz0omlbgs16gna",
     "ScannedAt": "2026-12-01T18:58:32.749000+00:00"
-  },
-  {
-    "UrlDomain": "cultour-mne-kos.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://gitlab.com/mintrocket36/dc35c65b-ed88-4ab5-ae42-4639f/-/raw/main/b57a69a8-ce45-44e6-868a-486148"
-    ],
-    "IP": [
-      "162.251.85.174"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/mintrocket36/dc35c65b-ed88-4ab5-ae42-4639f/-/raw/main/b57a69a8-ce45-44e6-868a-486148 | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/mintrocket36/dc35c65b-ed88-4ab5-ae42-4639f/-/raw/main/b57a69a8-ce45-44e6-868a-486148"
-    ],
-    "ReportId": "cmx4xwtx101rt0omlt2kxoc9j",
-    "ScannedAt": "2026-12-01T16:57:30.819000+00:00"
   }
 ]
