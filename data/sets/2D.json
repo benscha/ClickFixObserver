@@ -6740,53 +6740,5 @@
     ],
     "ReportId": "cmxglesg9000r0oml9rx0wpqc",
     "ScannedAt": "2026-12-09T20:40:47.766000+00:00"
-  },
-  {
-    "UrlDomain": "m.betper79.com",
-    "DeliveryUrl": [
-      "umttlsche01.cc"
-    ],
-    "PayloadUrl": [
-      "https://umttlsche01.cc/cdn/sync/traffic?r=5557"
-    ],
-    "IP": [
-      "104.21.9.67"
-    ],
-    "Related": [
-      {
-        "Value": "https://umttlsche01.cc/cdn/sync/traffic?r=5557|iex",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "irm https://umttlsche01[.]cc/cdn/sync/traffic?r=5557|iex",
-    "ResolvedDownloadUrl": [
-      "https://umttlsche01.cc/cdn/sync/traffic?r=5557|iex"
-    ],
-    "ReportId": "cmxgkgj4x00380omlxkokh9f8",
-    "ScannedAt": "2026-12-09T20:14:08.915000+00:00"
-  },
-  {
-    "UrlDomain": "m.odeonbet70.com",
-    "DeliveryUrl": [
-      "reptllsch01.cc"
-    ],
-    "PayloadUrl": [
-      "https://reptllsch01.cc/cdn/sync/traffic?r=07ce"
-    ],
-    "IP": [
-      "172.67.129.138"
-    ],
-    "Related": [
-      {
-        "Value": "https://reptllsch01.cc/cdn/sync/traffic?r=07ce|iex",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=07ce|iex",
-    "ResolvedDownloadUrl": [
-      "https://reptllsch01.cc/cdn/sync/traffic?r=07ce|iex"
-    ],
-    "ReportId": "cmxgk5yf900090omlg9xs2yq4",
-    "ScannedAt": "2026-12-09T20:05:55.628000+00:00"
   }
 ]
