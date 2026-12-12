@@ -241,27 +241,5 @@
     ],
     "ReportId": "cmxjkybzg06l90omlgufg6y5h",
     "ScannedAt": "2026-12-11T22:51:18.530000+00:00"
-  },
-  {
-    "UrlDomain": "ninjacart.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://gitlab.com/dryion515/d837-7a1b-4e39-8944-9dd2ba91e1bd/-/raw/main/e4ac-5c3d-409c-8341-3b8d72961932"
-    ],
-    "IP": [
-      "13.233.227.107"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/dryion515/d837-7a1b-4e39-8944-9dd2ba91e1bd/-/raw/main/e4ac-5c3d-409c-8341-3b8d72961932 | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/dryion515/d837-7a1b-4e39-8944-9dd2ba91e1bd/-/raw/main/e4ac-5c3d-409c-8341-3b8d72961932"
-    ],
-    "ReportId": "cmxjdu4iw05x80omliivk9zpa",
-    "ScannedAt": "2026-12-11T19:32:04.801000+00:00"
   }
 ]
