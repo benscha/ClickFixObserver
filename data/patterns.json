@@ -717,9 +717,9 @@
   {
     "Pattern": "IRM <URL> | IEX",
     "DistinctPayloadCount": 5,
-    "ReportCount": 52,
+    "ReportCount": 56,
     "FirstSeen": "2026-12-07T15:08:25.151000+00:00",
-    "LastSeen": "2026-12-14T11:59:53.088000+00:00",
+    "LastSeen": "2026-12-14T12:26:44.551000+00:00",
     "ReportIds": [
       "cmxdenn9z000h0omlqqwybw3a",
       "cmxdepkj8003l0omly20noegb",
@@ -772,7 +772,11 @@
       "cmxn7x17x0kfy0oml3umrxmjn",
       "cmxn7yrje0klp0oml2y0t8mnn",
       "cmxn7zhw90kn60omljud1yc9c",
-      "cmxn805h30ko30omlvyg08bhc"
+      "cmxn805h30ko30omlvyg08bhc",
+      "cmxn8ivhf0l8a0omlyx0khfmr",
+      "cmxn8k5ap0ldx0omlazio98sv",
+      "cmxn8rrmh0lpi0omlnxak9ngw",
+      "cmxn8yoyu0m2f0omlhspyafa1"
     ],
     "PayloadExamples": [
       "IRM gitlab[.]com/ImmOdest-56ZF6F/b53d418e-edd8-4ba0-8323-66c09d3634fe/-/raw/main/701-c6116c93b4f3 | IEX",
