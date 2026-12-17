@@ -122,13 +122,11 @@
   },
   {
     "Pattern": "irm <URL>|iex",
-    "DistinctPayloadCount": 10,
-    "ReportCount": 10,
-    "FirstSeen": "2026-12-10T06:19:54.526000+00:00",
+    "DistinctPayloadCount": 8,
+    "ReportCount": 8,
+    "FirstSeen": "2026-12-10T08:18:22.960000+00:00",
     "LastSeen": "2026-12-14T17:42:12.562000+00:00",
     "ReportIds": [
-      "cmxh63j5t04la0omlbo2pxqn3",
-      "cmxh63so004lr0oml1qscrvd6",
       "cmxhabw2g00q70omlcxobt2qc",
       "cmxhl2ebe01hq0omlm4uc4huw",
       "cmxhxynzs01z60omlf13l7ghk",
@@ -142,12 +140,10 @@
       "irm fastpkg64.cc/59r61y|iex",
       "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=3722|iex",
       "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=7e85|iex",
-      "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=a1c8|iex",
       "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=a2f3|iex",
       "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=abe7|iex",
       "irm https://reptllsch01[.]cc/cdn/sync/traffic?r=d121|iex",
       "irm https://sslyytocx22[.]cc/cdn/sync/traffic?r=6406|iex",
-      "irm https://umttlsche01[.]cc/cdn/sync/traffic?r=1d43|iex",
       "irm https://umttlsche01[.]cc/cdn/sync/traffic?r=76a5|iex"
     ]
   },
