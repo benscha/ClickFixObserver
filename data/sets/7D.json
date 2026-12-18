@@ -1,5 +1,43 @@
 [
   {
+    "UrlDomain": "igamingukraine.com",
+    "DeliveryUrl": [
+      "prediyama.icu"
+    ],
+    "PayloadUrl": [
+      "https://prediyama.icu/o-r3Ob5c-is157_u=49e7b675a16ea811"
+    ],
+    "IP": [
+      "66.29.148.12"
+    ],
+    "Related": [],
+    "Payload": "irm 'https://prediyama[.]icu/o-r3Ob5c-is157_u=49e7b675a16ea811' | iex;",
+    "ResolvedDownloadUrl": [
+      "https://prediyama.icu/o-r3Ob5c-is157_u=49e7b675a16ea811"
+    ],
+    "ReportId": "cmxs8he5x05nt0oml2lhm2bg4",
+    "ScannedAt": "2026-12-18T00:12:08.364000+00:00"
+  },
+  {
+    "UrlDomain": "www.trailblazersengineers.com",
+    "DeliveryUrl": [
+      "prediyama.icu"
+    ],
+    "PayloadUrl": [
+      "https://prediyama.icu/0256dc8ulcZ5zcB1=1cd2b511cc02581a"
+    ],
+    "IP": [
+      "188.114.97.0"
+    ],
+    "Related": [],
+    "Payload": "irm 'https://prediyama[.]icu/0256dc8ulcZ5zcB1=1cd2b511cc02581a' | iex;",
+    "ResolvedDownloadUrl": [
+      "https://prediyama.icu/0256dc8ulcZ5zcB1=1cd2b511cc02581a"
+    ],
+    "ReportId": "cmxs8h1oh05my0omlwqnr0l6f",
+    "ScannedAt": "2026-12-18T00:11:52.188000+00:00"
+  },
+  {
     "UrlDomain": "mobius.pe",
     "DeliveryUrl": [
       "prediyama.icu"
